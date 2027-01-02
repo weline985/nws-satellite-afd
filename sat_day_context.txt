@@ -1,55 +1,125 @@
 
 
-Number of AFDs with a satellite reference from 2026-12-31 06:00Z to 2027-01-01 06:00Z: 52
-Number of matching paragraphs: 56
-Coverage: COMPLETE (known unavailable AFDs: 0; offices with unavailable data: 0; failed listing requests: 0; AFDs analyzed: 658).
+Number of AFDs with a satellite reference from 2027-01-01 06:00Z to 2027-01-02 06:00Z: 80
+Number of matching paragraphs: 84
+Coverage: COMPLETE (known unavailable AFDs: 0; offices with unavailable data: 0; failed listing requests: 0; AFDs analyzed: 667).
 
-KABR , https://mesonet.agron.iastate.edu/p.php?pid=202612310601-KABR-FXUS63-AFDABR-AAC
-Issue time: 2026-12-31 06:01Z
-Matching lines: 2
-
-Continue to adjust sky cover/wx grids to match recent satellite
-trends. Rapid clearing taking place over the last couple hours
-up the James River valley, which models had actually showed
-earlier this afternoon. Not sure how far north this clearing
-will make it overnight. Still seeing indications in models of
-clouds hanging on longer in the Coteau region and also in the
-Leola hills. Lows will be colder in areas of clearing vs the
-warmer readings under cloud cover, so low temp forecast will be
-a struggle.
-
-Low CIGs around 500ft or lower, along with FG/BR will be the main 
-focus in the TAF period. Low clouds have departed KABR this evening, 
-while remaining in place over KATY. Satellite trends indicate low 
-clouds should stick around in KATY at least for the start of the TAF 
-period, with potential breaks towards morning and more so by 
-afternoon. KABR may see some redevelopment of lower CIGs towards 
-morning, but low confidence whether or not this happens. Stratus 
-deck remains just to the east of KMBG at 06Z, with potential for 
-this to spread west a bit towards Thursday morning. As for FG/BR, 
-potential for this exists across much of northern SD, with best 
-potential for VSBY below 1SM at KATY.
-
-================================================================================
-
-KABR , https://mesonet.agron.iastate.edu/p.php?pid=202701010316-KABR-FXUS63-AFDABR-AAB
-Issue time: 2027-01-01 03:16Z
+KABQ , https://mesonet.agron.iastate.edu/p.php?pid=202701011935-KABQ-FXUS65-AFDABQ
+Issue time: 2027-01-01 19:35Z
 Matching lines: 1
 
-Fog/stratus continues to spread southwest across the CWA this
-evening, with models continuing to be rather aggressive in
-continuation through much of the CWA into Friday morning.
-Visibility has been slowly lowering across the northern CWA 
-this evening, with several web cams across northern SD appearing
-to get somewhat dense. May need an advisory at some point this 
-evening and will continue to monitor conditions. Will continue 
-to make adjustments to sky/wx grids to align with satellite 
-trends.
+An upper level ridge is shifting east of NM and giving way to 
+backing and increasing southwest flow aloft ahead of a potent 
+upper level trough/low, currently impacting CA per the latest 
+water vapor satellite imagery. Well above average temperatures 
+will continue this afternoon, with new daily record highs likely 
+at a number of locales. Moisture advection will be rule tonight as
+the 1st lobe of vorticity swings east through AZ toward western 
+NM ahead of the mean upper level trough axis. The onset of 
+precipitation across western NM isn't anticipated until 12Z, when
+a round of winter highlights go into effect. The 12Z model data 
+is similar to previous forecast cycles, so held onto the warnings 
+and added the Jemez and northern/southern Sangre De Cristo 
+Mountains as an advisory through early Sunday morning. A mix of 
+rain/snow is anticipated at the lower elevations of western NM and
+may cause brief adverse travel impacts on US550 and I-40 near the
+Continental Divide. The 12Z GFS snow squall parameter is showing 
+good potential for snow squalls along/west of the Continental 
+Divide Saturday morning along the initial Pacific cold front. The 
+2nd vorticity maxima is forecast to move east across the area 
+Saturday night, keeping snow showers going across the mountains 
+and nearby highlands. Windy conditions are forecast Saturday both 
+ahead of and behind the initial Pacific cold front, aided across 
+eastern NM by a deepening lee side trough. Wind advisories for 
+Saturday can not be ruled out along/east of the central mountain 
+chain, but the latest NBM and MOS forecast speeds are just below 
+advisory threshold. That said, wind gusts between 40-50mph will be
+fairly common on Saturday. The stronger winds develop late 
+Saturday night on the backside of the ejecting trough, favoring 
+the east slopes of the central mountain chain and adjacent eastern
+highlands. A High Wind Watch has been issued for that area, 
+beginning late Saturday night, with gusts to 60 mph possible.
 
 ================================================================================
 
-KARX , https://mesonet.agron.iastate.edu/p.php?pid=202701010555-KARX-FXUS63-AFDARX
-Issue time: 2027-01-01 05:55Z
+KALY , https://mesonet.agron.iastate.edu/p.php?pid=202701011125-KALY-FXUS61-AFDALY
+Issue time: 2027-01-01 11:25Z
+Matching lines: 1
+
+.AVIATION /12Z FRIDAY THROUGH TUESDAY/...
+Through 12z Saturday...Satellite and observations indicating a 
+narrow patch of low level stratus clouds has become trapped 
+beneath an inversion at KGFL with IFR/LIFR cigs occurring. The 
+IFR/LIFR cigs should persist through much of the morning due to 
+the inversion likely taking several hours to erode. Otherwise, 
+VFR conditions should prevail into tonight. A disturbance 
+approaching from the north/west will bring scattered -SHSN to 
+KPOU after 09z Saturday. MVFR conditions with even borderline 
+IFR vsby could occur within any persistent -SHSN. The -SHSN 
+should remain south of KALB/KGFL/KPSF. Winds will be mainly 
+north-northeast at less than 5 kt through 12z Saturday.
+
+================================================================================
+
+KALY , https://mesonet.agron.iastate.edu/p.php?pid=202701011657-KALY-FXUS61-AFDALY
+Issue time: 2027-01-01 16:57Z
+Matching lines: 1
+
+.AVIATION /18Z FRIDAY THROUGH WEDNESDAY/...
+SCT-BKN mid and high level clouds are currently in place over
+the region. While most sites are VFR, KGFL is also seeing some 
+localized low clouds and fog thanks to stubborn moisture trapped
+close to the Champlain Valley/Lake George. These low clouds 
+will continue for the next hour or so, but should start to 
+dissipate soon based on recent satellite trends. Otherwise, it 
+will be VFR flying conditions through this evening with the 
+passing mid/high clouds and light to calm surface winds.
+
+================================================================================
+
+KALY , https://mesonet.agron.iastate.edu/p.php?pid=202701020542-KALY-FXUS61-AFDALY
+Issue time: 2027-01-02 05:42Z
+Matching lines: 1
+
+.AVIATION /06Z SATURDAY THROUGH WEDNESDAY/...
+Through 06z Sunday...Similar to last night, satellite imagery
+shows low level stratus clouds expanding southward from the 
+lower Champlain Valley into the upper Hudson Valley near KGFL. 
+So will mention IFR cigs developing at KGFL shortly after 06z 
+and likely remaining through at least 12z. Some hi-res guidance 
+indicating the patchy low stratus clouds may even propagate as 
+far south as KALB just prior to 12z, so will mention a TEMPO for
+IFR cigs there. Otherwise, a disturbance brushing the southern 
+part of the area will bring scattered -SHSN to KPOU between 
+09z-14z, with occasional MVFR conditions. VFR conditions will 
+then develop at all sites by mid to late morning and should 
+prevail through the rest of the 24 hour TAF period. Winds will 
+initially be variable less than 5 kt, becoming north-northeast 
+and increasing to 6-10 kt with guts of 15 kt developing by late 
+morning.
+
+================================================================================
+
+KAPX , https://mesonet.agron.iastate.edu/p.php?pid=202701020531-KAPX-FXUS63-AFDAPX
+Issue time: 2027-01-02 05:31Z
+Matching lines: 1
+
+Current radar and satellite show low clouds over much of 
+northern MI this morning with snow flurries across higher 
+terrain spots of NW lower. Surface observations depict a ~1030 
+mb surface high building into southern Ontario as a lake induced
+surface low exits the region for the eastern seaboard. Breezy 
+NE winds over the sunrise side will linger into mid morning, as 
+the surface gradient gradually weakens. Otherwise, winds will 
+become mostly calm today as skies gradually clear. Temperatures 
+will warm into the mid to high 30s for northern lower, but 
+remain near freezing this afternoon for eastern upper due to a 
+slightly cooler airmass coming off the Canadian Shield.
+
+================================================================================
+
+KARX , https://mesonet.agron.iastate.edu/p.php?pid=202701010856-KARX-FXUS63-AFDARX
+Issue time: 2027-01-01 08:56Z
 Matching lines: 1
 
 Satellite imagery shows low level stratus and fog sagging
@@ -62,123 +132,379 @@ last through most of the 01.06Z TAF period.
 
 ================================================================================
 
-KBIS , https://mesonet.agron.iastate.edu/p.php?pid=202612311206-KBIS-FXUS63-AFDBIS
-Issue time: 2026-12-31 12:06Z
+KBIS , https://mesonet.agron.iastate.edu/p.php?pid=202701012131-KBIS-FXUS63-AFDBIS
+Issue time: 2027-01-01 21:31Z
 Matching lines: 1
 
-High clouds have exited western ND, although another 
-batch is heading that way from eastern Montana. You can now see 
-the western extent of the stratus over the northwest and west 
-central. Stratus is situated over the eastern portions of 
-Divide, Williams and McKenzie counties and much of Dunn. In the 
-southwest, patchy radiation fog has developed over portions of 
-Stark, Hettinger and Adams counties in the absence of thicker 
-high clouds. We also made some adjustments to sky cover out west
-this morning based on latest satellite imagery.
+Water vapor imagery shows an upper level wave over the south
+central continues to move into the James River Valley. An SPS 
+has been issued for freezing rain and freezing drizzle with this
+system. The system is pretty progressive which is helping keep 
+rain accumulations minimal. Surface pavement temperatures are at
+or above freezing which will help keep roadways from becoming 
+slick. Although, sidewalks and parking lots may be slick from 
+freezing rain and freezing drizzle. Freezing rain is forecast to
+exit the forecast area later this afternoon. A warm front 
+continues to slide up into the southwest which has warmed 
+temperatures into the lower 40s while much of the state still 
+remain at or below freezing. Portions of the southwest and south
+central are starting to break out of the clouds. However, Low 
+stratus is forecast to linger east of the Missouri River this 
+afternoon before the low stratus progress westward this evening.
+Low stratus will settle to the ground again this evening which 
+will likely lead to areas of dense fog tonight through tomorrow 
+morning.
 
 ================================================================================
 
-KDDC , https://mesonet.agron.iastate.edu/p.php?pid=202612311001-KDDC-FXUS63-AFDDDC
-Issue time: 2026-12-31 10:01Z
+KBMX , https://mesonet.agron.iastate.edu/p.php?pid=202701012043-KBMX-FXUS64-AFDBMX
+Issue time: 2027-01-01 20:43Z
 Matching lines: 1
 
-WV imagery indicates weak ridging aloft transitioning east 
-through the Western High Plains. Near the surface, a weak lee 
-side trough of low pressure remains anchored near and along the 
-Colorado line.
+At the surface this afternoon, a low over the Great Lakes is
+expected to push SEWD to just off of the NJ coast by Saturday
+morning. As it does so, it will drag a front SWD across portions
+of ERN Conus to near MO/KY/VA by Saturday morning. This will in
+turn weaken and pinch our ERN Conus ridge to just over the SE US.
+At the same time in the upper levels, a few weak perturbations
+will move through the NW flow into portions of C AL. These
+occurrences will result in some pattern changes across C AL.
+First off, with weak low level SRLY flow and our weakening ridge,
+temperatures will moderate in the short term. We have generally
+seen the last of freezing temperatures for the next week.
+Satellite is indicating increasing cloud cover in WRN AL around
+the weakening ridge. The upper disturbances will interact with
+the increasing moisture profile and allow for some light rain
+showers (maybe a little drizzle at times) to move into portions
+of C AL late this afternoon, spreading and continuing off/on
+through roughly Sunday morning. Any QPF amounts will be light.
+For Saturday into Sunday morning, the surface front is expected
+to make a bit more progress SWD as ridging builds behind it over
+ERN Canada and NE Conus. It should wedge into AL before stalling
+across far NW AL to E Central AL. This should begin to pinch our
+precipitation areas to more of the SW half of the CWA as Saturday
+progresses into early Sunday. Sunday during the day should allow 
+for a brief lull in the activity as a weak temporary upper ridge 
+progresses across ERN Conus.
 
 ================================================================================
 
-KDDC , https://mesonet.agron.iastate.edu/p.php?pid=202701010423-KDDC-FXUS63-AFDDDC
-Issue time: 2027-01-01 04:23Z
+KBMX , https://mesonet.agron.iastate.edu/p.php?pid=202701020455-KBMX-FXUS64-AFDBMX
+Issue time: 2027-01-02 04:55Z
 Matching lines: 1
 
-WV imagery indicates ridging aloft amplifying across the Central Plains.
-Near the surface, a weak lee side trough of low pressure remains anchored
-near and along the Colorado line.
+Water vapor imagery this evening reveals an upper level shortwave
+pushing across the northeast US as ridging builds in across the
+Southern Plains. At the surface, a cold front can be analyzed
+sliding south across the Midwest. This front will eventually work
+into Central Alabama Saturday evening as the upper level ridge
+shifts across the Southeast. As we head into the weekend, we will
+see a few H85-H7 impulses rotate around the periphery of the mid
+level ridge. As they pass through the region, we will see a
+gradual increase in moisture across the region. This will lead to
+occasional bouts of light rain and drizzle through the weekend.
+Overall, rainfall amounts will be minimal through Sunday evening.
 
 ================================================================================
 
-KDTX , https://mesonet.agron.iastate.edu/p.php?pid=202612310840-KDTX-FXUS63-AFDDTX
-Issue time: 2026-12-31 08:40Z
+KCAE , https://mesonet.agron.iastate.edu/p.php?pid=202701010625-KCAE-FXUS62-AFDCAE
+Issue time: 2027-01-01 06:25Z
 Matching lines: 1
 
-A ridge of high pressure will expand across the eastern Great Lakes 
-and central Appalachians tonight and Thursday. This will result in 
-an increasing southwesterly gradient across Se Mi. Satellite trends 
-support a clearing of the high based clouds overhead tonight, which 
-will maintain a degree of boundary layer cooling, keeping sfc wind 
-speeds light through the morning. Model solutions remain in 
-reasonable agreement in showing the stratus over Lake Mi expanding 
-eastward toward MBS and FNT overnight. Recent model trends are 
-suggesting a possible mix of low stratus and fog late tonight into 
-Thursday morning, with probabilities for fog increasing at FNT. The 
-Detroit terminals may see some shallow fog toward daybreak based on 
-current sfc/dewpoint trends.
+Surface high-pressure is dominating with mainly clear skies and
+light to calm winds expected, allowing temperatures to drop 
+rather quickly. Satellite imagery show high clouds over northern
+Georgia. Obs show dewpoint depressions of around 2-3 degrees.
+The high clouds are expected to move into the FA tonight ahead
+of a shortwave trough over the mid-Mississippi Valley, which 
+would limit peak radiational cooling. Temperatures are already 
+in the mid to upper-20s; although the clouds moving in should
+limit further rapid cooling. Due to this cloud cover expected
+before sunrise, and cross over temps being very low, confidence
+remains low that freezing fog develops overnight. However, 
+there remains a small chance (10-20%) for patchy freezing fog to
+develop most likely near bodies of water between the 6am to 9am
+timeframe. Conditions will be monitored through the overnight.
 
 ================================================================================
 
-KDTX , https://mesonet.agron.iastate.edu/p.php?pid=202612311156-KDTX-FXUS63-AFDDTX
-Issue time: 2026-12-31 11:56Z
+KCAE , https://mesonet.agron.iastate.edu/p.php?pid=202701011200-KCAE-FXUS62-AFDCAE
+Issue time: 2027-01-01 12:00Z
 Matching lines: 1
 
-A surface ridge has led to a very dry column over much of Southeast 
-Michigan. Above the surface, the western edge of an upper level 
-trough an corresponding increase in westerly flow is pushing into 
-sections of northern Lower Michigan. As this trough settles in, 
-southwesterly gradient flow is expected to become better organized 
-and bring the potential for MVFR ceilings to KMBS, KFNT and KPTK. 
-Based on satellite trends did include a TEMPO this morning. Farther 
-south, the southwesterly flow is expected to maintain the dry lower 
-atmosphere and VFR conditions. A southwest wind direction is favored 
-throughout the period.
+Satellite imagery early this morning shows a break in the high 
+clouds moving into the Midlands and CSRA. This has allowed fog 
+to develop near bodies of water. In addition, traffic webcams 
+and surface observations show a few pockets of reduced 
+visibility due in part to leftover smoke from fireworks. Any 
+ongoing visibility issues should improve a couple hours after 
+sunrise as the noctural inversion breaks. For the remainder of 
+the day, high pressure will result in another day of cool and 
+dry weather and light winds with addition cirriform clouds 
+passing through the region.
 
 ================================================================================
 
-KFFC , https://mesonet.agron.iastate.edu/p.php?pid=202612311947-KFFC-FXUS62-AFDFFC
-Issue time: 2026-12-31 19:47Z
+KCAE , https://mesonet.agron.iastate.edu/p.php?pid=202701020004-KCAE-FXUS62-AFDCAE
+Issue time: 2027-01-02 00:04Z
 Matching lines: 1
 
-Current satellite loop shows clear skies across the region this 
-afternoon. Expecting things to stay clear through Friday with some 
-increased cloud cover Fri night associated with a weak wave moving 
-east across TN through Sat morning. High pressure currently
-centered over the Carolinas will shift SW becoming centered over 
-south GA Friday. This ridge will keep the weak wave over TN from 
-moving south into GA keeping the area dry through the short term. 
-One thing this ridge will also do is allow temps to warm a bit 
-into the weekend. Looking at highs Fri about 5 deg warmer than 
-today and highs Sat about another 5 deg warmer. Low temps tonight 
-still expected to be at or slightly below freezing with Sat 
-morning lows slightly warmer. With the increased cloud cover 
-across north and west GA Friday night we will not see very 
-efficient diurnal cooling keeping temps in the middle and upper 
-30s to lower 40s. We will still see some lower to middle 30s 
-across portions of central and east GA where we dont have the 
-increased cloud cover all night.
+Surface high pressure will weaken and begin to shift south of
+the area tonight into Saturday ahead of an approaching cold
+front from the north. Satellite imagery showing some higher
+clouds overhead but shifting off to the east but mid level
+clouds around 10kft are spilling into the region in the
+northwesterly flow aloft. Low level moisture is a bit better
+than last night and may again result in some patchy fog mainly
+along bodies of water but the cloud cover if thick enough and
+persistent enough may limit any possible fog formation so only
+including in a tempo group during the predawn hours. Light to
+calm winds overnight will pick up from the west to northwest
+after 15z-17z ahead of an approaching dry cold front that will
+arrive toward the end of the forecast period. SCT-BKN mid and
+high clouds likely through the day.
 
 ================================================================================
 
-KFSD , https://mesonet.agron.iastate.edu/p.php?pid=202612310939-KFSD-FXUS63-AFDFSD
-Issue time: 2026-12-31 09:39Z
-Matching lines: 1
+KCAE , https://mesonet.agron.iastate.edu/p.php?pid=202701020558-KCAE-FXUS62-AFDCAE
+Issue time: 2027-01-02 05:58Z
+Matching lines: 2
 
-Latest satellite imagery shows low level stratus and patchy fog 
-continuing to retreat to the north late this evening. Ceilings 
-remain down to LIFR levels while visibilities span between VFR to 
-all the way down to LIFR. The low level stratus and patchy fog will 
-push north of the area over the next couple of hours, leaving VFR 
-conditions for the rest of the overnight timeframe. Can't rule out 
-the potential for additional fog to develop tonight, but think this 
-has a low chance of occurring, especially at any TAF site. This will 
-leave light southeasterly winds for the rest of the night. Some low 
-level wind shear (LLWS) begins the TAF period as well, but should 
-cease over the next few hours.
+Surface high pressure is expected to weaken tonight ahead of an
+approaching cold front from the west. Low-level moisture is a
+bit higher than last night as there is slight WAA ahead of the
+shortwave moving across the Upper Midwest. Current obs show
+dewpoint depressions of a few degrees. High to mid- level 
+clouds are moving over the FA via satellite imagery. Due to the
+increased moisture and relatively light winds, areas of patchy 
+fog are possible mainly along bodies of water. If clouds persist
+overnight, it areas of fog may not develop and prevent peak 
+radiational cooling. On Saturday, temperatures will approach 60F
+ahead of the shortwave that passes just to the north, but will 
+send a cold front Saturday into Sunday. It is expected to be a 
+dry front as it is moisture deprived. Behind the cold front to 
+end the weekend, temperatures drop with highs in the 50s and 
+lows near freezing.
+
+Satellite imagery tonight shows mid-level cloudiness with bases
+around 8000 feet moving into the region. These clouds are
+thicker than last night and should aid in reducing the threat of
+patchy freezing fog towards daybreak. Maintaining a TEMPO at all
+terminals as a precaution and will push back or removed as
+needed. Light to calm winds tonight will increase on Saturday 
+and shift to a northerly direction in the afternoon behind a 
+backdoor cold front. No restrictions are anticipated with the 
+passage of the dry cold front.
 
 ================================================================================
 
-KGJT , https://mesonet.agron.iastate.edu/p.php?pid=202701010557-KGJT-FXUS65-AFDGJT
-Issue time: 2027-01-01 05:57Z
+KCLE , https://mesonet.agron.iastate.edu/p.php?pid=202701011925-KCLE-FXUS61-AFDCLE
+Issue time: 2027-01-01 19:25Z
+Matching lines: 1
+
+.DISCUSSION...
+KEY MESSAGE 1... 
+Early afternoon infrared satellite and water vapor loops show a
+well-organized mid/upper shortwave trough and associated closed
+low near the northern edge of Lake Huron. This feature will dive
+SSE across the southern Great Lakes this evening, reaching the 
+Mid Atlantic coast by Saturday morning. Normally, such a system
+in January would bring a chunk of arctic air, a burst of
+accumulating snow, and a period of accumulating lake-effect 
+snow in its wake. However, since the super-charged Pacific jet 
+driven by the near record El Nino continues to flood Canada with
+mild air, there is no cold air for tonight's shortwave/closed 
+low to tap into. As a result, this will be a very minor, low-
+impact event.
+
+================================================================================
+
+KCRP , https://mesonet.agron.iastate.edu/p.php?pid=202701010628-KCRP-FXUS64-AFDCRP
+Issue time: 2027-01-01 06:28Z
+Matching lines: 1
+
+Conditions will deteriorate over the next few hours as fog and low 
+stratus spreads across S TX. LIFR VSBY has already developed across 
+the VCT TAF site due to fog and a stratus deck can be seen via 
+satellite spreading north toward the ALI site. LRD, COT and CRP will 
+also drop to IFR/LIFR through the overnight hours and into early 
+Friday morning. The caveat will be strengthening winds just above 
+the surface which will help to mix up the environment and could lead 
+to improvements to MVFR levels for the visibilities toward sunrise. 
+However, CIGs are still expected to be IFR or lower. By mid morning 
+Friday, conditions will improve to MVFR/VFR and surface winds will 
+increase through the afternoon with gusts up to 20-25 knots, mainly 
+the eastern TAF sites. Models indicate winds will remain elevated 
+through Friday evening, but will gradually relax and IFR/LIFR 
+conditions will be possible again Friday night.
+
+================================================================================
+
+KCRP , https://mesonet.agron.iastate.edu/p.php?pid=202701011913-KCRP-FXUS64-AFDCRP
+Issue time: 2027-01-01 19:13Z
+Matching lines: 1
+
+MVFR CIGS have held strong for eastern sites. Satellite
+presentation does indicate an increase in cloud breaks and think
+this deck should begin to think out over the next hour or two.
+Overnight expect MVFR CIGS to develop once again. Winds remain
+elevated enough to limit any potential for fog. Gusty winds are
+expected this afternoon and again at the end of this period.
+
+================================================================================
+
+KDDC , https://mesonet.agron.iastate.edu/p.php?pid=202701011010-KDDC-FXUS63-AFDDDC
+Issue time: 2027-01-01 10:10Z
+Matching lines: 2
+
+WV imagery indicates ridging aloft amplifying across the Central 
+Plains. Near the surface, a weak lee side trough of low 
+pressure remains anchored near and along the Colorado line.
+
+Satellite imagery at 10z Fri depicted widespread thin cirrus,
+and stratus/areas of fog remaining east of the airports - from
+Pratt eastward as of 10z. Models expect any stratus/fog to
+remain east of DDC/HYS through this morning, but this will need
+monitoring. Otherwise, excellent flying weather will continue
+Friday with VFR/SKC, varying cirrus, and light winds. Stratus
+and areas of fog will make further westward progress into the
+airports Saturday morning, and included degrading flight
+categories at the end of this set of TAFs.
+
+================================================================================
+
+KDDC , https://mesonet.agron.iastate.edu/p.php?pid=202701020445-KDDC-FXUS63-AFDDDC
+Issue time: 2027-01-02 04:45Z
+Matching lines: 1
+
+WV imagery indicates ridging aloft shifting slowly east through the 
+Central Plains. Meanwhile, an upper level trough of low pressure is 
+pushing ashore into southern California. Near the surface, a lee 
+side trough of low pressure remains anchored in eastern Colorado.
+
+================================================================================
+
+KEAX , https://mesonet.agron.iastate.edu/p.php?pid=202701020541-KEAX-FXUS63-AFDEAX
+Issue time: 2027-01-02 05:41Z
+Matching lines: 1
+
+Keeping an eye on observations between issuances, only marginal
+BR has developed in far northwestern MO. Additionally, 
+satellite imagery shows dense fog continuing to recede off 
+towards the northwest. With those factors in mind, have pulled 
+back on appreciable mentions of vis reductions during the 
+period. Patchy FG/BR is not out of the question, but confidence 
+has increased in less impacts to terminals beyond far 
+northwestern MO/northeastern KS. Observations and trends will 
+continued to be monitored for any necessary amendments. 
+Additionally, guidance has become increasingly optimistic on the
+maintenance of higher MVFR categories through most of the 
+period, with IFR ceilings spreading from west to east after 0z 
+into western MO. Lowered ceilings to hint at this potential, and
+timed mention with gusts picking up after 20z.
+
+================================================================================
+
+KFFC , https://mesonet.agron.iastate.edu/p.php?pid=202701010819-KFFC-FXUS62-AFDFFC
+Issue time: 2027-01-01 08:19Z
+Matching lines: 1
+
+Current satellite shows most clear skies over the southern half of
+the area with scattered high level cloud cover streaming in from
+the NW. Some areas near the metro are reporting HZ with reduced
+visibilities possibly due to an inversion with firework smoke but
+overall this will inevitably lift around sunrise this morning.
+Expecting this high level cloud cover to push off to the east
+throughout today with skies clearing from west to east. Temps
+currently in the low 30s will rise into the mid to upper 50s by
+this afternoon which will be within 5 degrees of normal. The area
+will remain on the eastern periphery of the long-wave ridging
+through the central CONUS through Saturday but there is an
+indication that we will see a wave push into the northern portions
+of the area early Saturday morning. Rain chances remain less than
+30% but CAMs are picking up on just enough moisture to squeeze out
+light showers entering the area around 4-5am and pushing east
+through the late morning to early afternoon. Accumulations will be
+up to a trace at most with these showers if they're able to
+materialize. Temps will rise into the upper 50s to low 60s on
+Saturday with abundant cloud cover.
+
+================================================================================
+
+KFFC , https://mesonet.agron.iastate.edu/p.php?pid=202701012003-KFFC-FXUS62-AFDFFC
+Issue time: 2027-01-01 20:03Z
+Matching lines: 1
+
+Current satellite shows high clouds streaming across the region 
+ahead of the next weak wave developing across the Mid MS river 
+valley. High pressure is centered over central and southern GA and
+is expected to weaken slightly as it slides south over FL through
+sat afternoon. This ridge moving south will allow this weak wave 
+to push into North GA Sat morning with increased mid to low level 
+clouds. We will also see some very isolated showers with this wave
+but it is extremely moisture starved so not expecting much in the
+way of precipitation accumulation (a tenth of an inch or less). 
+Keeping rain chances at 20% or less through Sat night.
+
+================================================================================
+
+KFGF , https://mesonet.agron.iastate.edu/p.php?pid=202701011234-KFGF-FXUS63-AFDFGF
+Issue time: 2027-01-01 12:34Z
+Matching lines: 1
+
+Guidance has been persistent in bringing a transient but 
+present mid level wave west to east across ND into MN today. 
+Looking upstream in satellite imagery, it's hard to pinpoint 
+this particular wave; but that doesn't mean it isn't embedded in
+within the flow as there is plenty of mid/upper moisture and 
+energy emanating out of the exit region of the Pacific Jet 
+nosing over the Rockies into the Northern Plains.
+
+================================================================================
+
+KFGZ , https://mesonet.agron.iastate.edu/p.php?pid=202701010906-KFGZ-FXUS65-AFDFGZ
+Issue time: 2027-01-01 09:06Z
+Matching lines: 1
+
+Today...A strong Pacific weather system is currently visible off the 
+coast of California in WV satellite imagery. This will continue 
+to deepen as it dives southward early this morning, before rapidly
+moving eastward by the afternoon. Before the arrival of this 
+system, we will have one more day of relatively quiet weather with
+dry conditions and above normal temperatures. Winds start to pick
+up ahead of the looming system with southerly gusts near 30-40 
+mph possible by late morning.
+
+================================================================================
+
+KFSD , https://mesonet.agron.iastate.edu/p.php?pid=202701011152-KFSD-FXUS63-AFDFSD
+Issue time: 2027-01-01 11:52Z
+Matching lines: 1
+
+IFR/LIFR conditions for areas mostly north of I-90, and VFR/MVFR for 
+areas south of I-90 so far this morning. Current satellite shows fog 
+drifting further south into Hutchinson County and east into 
+northwest IA. The fog is a bit temperamental so confidence in how 
+far south it will extend this morning remains low, but will continue 
+to monitor.
+
+================================================================================
+
+KGID , https://mesonet.agron.iastate.edu/p.php?pid=202701012011-KGID-FXUS63-AFDGID
+Issue time: 2027-01-01 20:11Z
+Matching lines: 1
+
+Fog has lingered a bit longer than expected in far southeastern
+portions of the area. Areas southeast of a line from Russell, KS
+to Hebron, NE remain in dense fog, and satellite shows very
+little change over the past hour or so. Meanwhile, the rest of
+the area is mostly sunny with light winds and temperatures in 
+the upper 40s and 50s...a very pleasant New Year's Day.
+
+================================================================================
+
+KGJT , https://mesonet.agron.iastate.edu/p.php?pid=202701011140-KGJT-FXUS65-AFDGJT
+Issue time: 2027-01-01 11:40Z
 Matching lines: 1
 
 Nothing glaring as far as change is showing up compared to 24 hours 
@@ -200,295 +526,446 @@ start out very warm and mostly dry.
 
 ================================================================================
 
-KHGX , https://mesonet.agron.iastate.edu/p.php?pid=202612310607-KHGX-FXUS64-AFDHGX
-Issue time: 2026-12-31 06:07Z
+KGLD , https://mesonet.agron.iastate.edu/p.php?pid=202701012157-KGLD-FXUS63-AFDGLD
+Issue time: 2027-01-01 21:57Z
 Matching lines: 1
 
-Current satellite shows partly cloudy skies over 
-the marine areas, and clear skies elsewhere. Ridging begins to build 
-in today, allowing for mostly benign weather conditions through the 
-work week. Highs will generally be in the 70s, and lows in the 60s 
-through the rest of this week. For those of you celebrating the New 
-Year on Thursday night into Friday morning, expect light 
-southeasterly winds, partly cloudy skies, and temps in the high 50s 
-to low 60s. The main forecast concern will be nightly periods of fog 
-for the next several days; onshore flow advects Gulf moisture into 
-the area, and winds become very light during the overnight periods. 
-Early this morning, the highest probabilities for fog are along the 
-coast and generally west of I-45. On Thursday night into Friday (NYE 
-into New Year's Day), fog becomes more widespread across the area. 
-Smoke from nearby NYE/New Year's firework festivities can aid in fog 
-development, as smoke particles act as cloud condensation nuclei 
-(CCN)... I know that's a mouthful. To put it simply, CCN are tiny 
-particles in the atmosphere that water vapor can cling to, and 
-condense to form cloud droplets. All this to say, visibilities may 
-drop significantly after midnight, and a Dense Fog Advisory may be 
-needed for NYE into New Year's Day. These periods of nightly fog are 
-possible through Saturday night before a front pushes through the 
-region on Sunday.
+A Dense Fog Advisory has been issued for counties along and east of 
+the Kansas Highway 25 Corridor from 02 to 18Z Saturday (7 pm MST 
+Friday to 11 am MST Saturday) in association with the higher 
+dewpoints. Cloud cover today has kept temperatures mostly in the mid 
+to upper 50s, a couple of degrees below the forecast for today. When 
+paired with the moisture advection from the southeast, confidence in 
+dense fog occurring is over 80%. Satellite imagery and REFS guidance 
+indicate cloud cover may be allowed to remain in place through the 
+night, though fog is still expected in this scenario, as moisture 
+advection is the main driver. However, cloud cover still could hold 
+fog off until around 06Z (11 pm MST) if it remains. Visibilities 
+around a quarter mile or less are expected in dense fog tonight, 
+with areas along and west of U.S. Highway 83 at highest risk for 
+freezing fog. Roads may become slick in these areas where freezing 
+fog develops. An expansion of the advisory westward may be 
+considered later on tonight, as REFS guidance gives up to a 60% 
+probability that dense fog expands to the U.S. 385 Corridor in 
+Eastern Colorado.
 
 ================================================================================
 
-KHGX , https://mesonet.agron.iastate.edu/p.php?pid=202612311137-KHGX-FXUS64-AFDHGX
-Issue time: 2026-12-31 11:37Z
+KGLD , https://mesonet.agron.iastate.edu/p.php?pid=202701012347-KGLD-FXUS63-AFDGLD
+Issue time: 2027-01-01 23:47Z
 Matching lines: 1
 
-Satellite imagery reveals dense fog and low ceilings mainly west
-of Southeast Texas early this morning. Reduced visibilities and
-ceilings will be possible through 15Z this morning, especially 
-for terminals west of I-45. VFR conditions return later this 
-morning as southeasterly winds pick up around 8-12 kt. Occasional 
-gusts up to 20 kt will be possible through the afternoon. Going 
-into the evening, ceilings will gradually decrease followed by 
-visibilities. IFR to LIFR ceilings and visibilities are 
-anticipated especially after 06Z/Friday and into Friday morning. 
-Visibilities may be further impacted by smoke from fireworks as 
-that can enhance the development of fog. The timing of ceilings 
-degrading remains a bit uncertain, mainly for GLS and LBX. 
-Conditions expected to gradually improve after mid-morning on 
-Friday, but coastal terminals may have sea fog lingering leading 
-to a prolonged period of reduced ceilings/visibilities.
+Conditions are currently VFR at both KGLD and KMCK. Quarter mile 
+visibility in dense freezing fog will be the main concern for both 
+terminals, as southeasterly winds are advecting in higher dewpoints 
+across the area. Satellite imagery shows fog already beginning to 
+work its way westward, arriving at KMCK as early as 04Z, though 
+currently favoring onset a few hours later. Fog is not expected at 
+KGLD until much later (around 13Z), and will be short-lasting as 
+solar heating begins to kick in. Persistent southeasterly winds will 
+keep visibilities lower at KMCK into the afternoon hours. Winds will 
+be a bit more breezy for both terminals starting Saturday morning, 
+and lasting through the remainder of the TAF period.
 
 ================================================================================
 
-KHUN , https://mesonet.agron.iastate.edu/p.php?pid=202612310708-KHUN-FXUS64-AFDHUN
-Issue time: 2026-12-31 07:08Z
+KGRR , https://mesonet.agron.iastate.edu/p.php?pid=202701011135-KGRR-FXUS63-AFDGRR
+Issue time: 2027-01-01 11:35Z
 Matching lines: 1
 
-Current satellite imagery shows clearing skies as clouds shift
-east of the area under the influence of sfc high pressure.
-Combined with calm winds and below freezing temperatures
-overnight, patchy freezing fog is likely. Dew point depressions
-will be what limits the freezing fog from becoming widespread.
-Lower dewpoint depressions and subsequent higher chances of
-freezing fog remain primarily in NW AL as well as along large
-bodies of water. Any fog that does form should begin to dissipate
-by the late morning hours. Be sure to use caution on your morning
-commute as conditions could be slick.
+IR loop shows a band of stratocu sinking south over Lower MI and
+Wisconsin; we'll see ceilings fall to MVFR today. We'll see
+improvement in cloud cover Saturday as subsidence associated with
+ridging aloft moves over the terminals.
 
 ================================================================================
 
-KHUN , https://mesonet.agron.iastate.edu/p.php?pid=202612311025-KHUN-FXUS64-AFDHUN
-Issue time: 2026-12-31 10:25Z
+KGRR , https://mesonet.agron.iastate.edu/p.php?pid=202701011529-KGRR-FXUS63-AFDGRR
+Issue time: 2027-01-01 15:29Z
 Matching lines: 1
 
-This should also help keep freezing fog very patchy and not very 
-widespread or dense. However, near and east of the I-65 corridor 
-some pockets of freezing fog could still limit visibilities to 
-between 3 and 5 miles. At this time, no freezing fog product is 
-expected to be issued, but will monitor satellite/observational 
-trends over the next few hours for the potential around daybreak.
+Satellite and surface observations show a cold front dropping
+southward across Lower Michigan and approaching the I-96 corridor.
+Accompanying the front is an apparent narrow band of drizzle 
+based on the KGRR radar, but this precipitation should not be 
+impactful given temperatures above freezing. The drizzle is within
+a larger area of stratocumulus ahead of the front that is providing
+cloudy skies to southern Lower MI. We expect possible brief clearing
+immediately behind the front later today, followed by a quick return
+to mostly cloudy skies lasting into at least early tonight. Partial
+clearing of low clouds may occur prior to midnight, but this is 
+uncertain.
 
 ================================================================================
 
-KHUN , https://mesonet.agron.iastate.edu/p.php?pid=202612311138-KHUN-FXUS64-AFDHUN
-Issue time: 2026-12-31 11:38Z
+KGRR , https://mesonet.agron.iastate.edu/p.php?pid=202701011751-KGRR-FXUS63-AFDGRR
+Issue time: 2027-01-01 17:51Z
 Matching lines: 1
 
-Based on satellite imagery and 6SM observations near the KHSV
-airport, some MVFR VSBY restrictions could happen at times between
-12Z and 14Z at either terminal, before dissipating. Thus, included
-a tempo group for MVFR VSBYS at KHSV and KMSL. Otherwise, VFR 
-conditions are expected with light and variable winds at both 
-terminals.
+There was a signal in the models for temporary partial clearing of
+clouds behind the front, but latest satellite shows clouds filling
+in behind the front. Thus, our modified expectation is for ceilings
+persisting through at least 00Z areawide with any breaks being 
+very short-lived. Ceilings could at least climb above 3000 ft 
+before descending again overnight.
 
 ================================================================================
 
-KICT , https://mesonet.agron.iastate.edu/p.php?pid=202612310903-KICT-FXUS63-AFDICT
-Issue time: 2026-12-31 09:03Z
-Matching lines: 1
-
-Current satellite water vapor imagery shows a robust upper-level PV 
-wave over the eastern Pacific, expected to reach southern California 
-by Friday afternoon. The system will continue it's eastward track, 
-reaching the Central Plains by Saturday night. At that time, a low-
-level jet will significantly increase the moisture transport into 
-Kansas, triggering a band of numerous rain showers and embedded 
-thunderstorms. Current model trends consistently show elevated 
-instability moving into the area, paired with steeper mid-level 
-lapse rates and modest wind shear. We may see a few fast moving 
-thunderstorm line segments race northeast across the region late 
-Saturday night, with gusty winds sub-severe winds possible. As 
-models continue to show progressive PV wave movement, precipitation 
-should tapper off quickly by Sunday afternoon and evening over the 
-area. The weather pattern looks to remain dry with above-normal 
-temperatures throughout next week.
-
-================================================================================
-
-KILN , https://mesonet.agron.iastate.edu/p.php?pid=202612311042-KILN-FXUS61-AFDILN
-Issue time: 2026-12-31 10:42Z
-Matching lines: 1
-
-.DISCUSSION...
-KEY MESSAGE 1)
-NEAR TERM: Patchy fog has developed across the region this evening
-under clear skies. A rogue low stratus deck has developed in south
-central Ohio, best seen through Nighttime Microphysics. This
-continues to drift slowly northeast, tanking visibility to a mile or
-less. Given that temperatures are in the 20s, there is a possibility
-that some freezing fog may occur, though do not anticipate impacts to
-roadways. Perhaps some glazing on trees, grass, and cars. 
----
-
-================================================================================
-
-KIND , https://mesonet.agron.iastate.edu/p.php?pid=202612311413-KIND-FXUS63-AFDIND
-Issue time: 2026-12-31 14:13Z
-Matching lines: 1
-
-Surface high pressure was found over WV and eastern KY early this 
-morning, extending its influence west across Indiana. A broad area of 
-low pressure was found over the Rockies and western plains. This was 
-resulting in weak southeasterly flow across Central Indiana. GOES19 
-shows some high cloud arriving across Central Indiana. Some patchy 
-fog was still in place across Indiana, but was mixing out more 
-rapidly today as compared to yesterday.
-
-================================================================================
-
-KIND , https://mesonet.agron.iastate.edu/p.php?pid=202612311644-KIND-FXUS63-AFDIND
-Issue time: 2026-12-31 16:44Z
-Matching lines: 1
-
-Satellite imagery shows a broken deck of mid-level clouds stretched 
-across Indiana. To the west, a scattered layer of higher clouds 
-reside and are moving eastward over the next several hours. No 
-impacts to flight category are expected with these and VFR 
-conditions are reflected in the TAF.
-
-================================================================================
-
-KIND , https://mesonet.agron.iastate.edu/p.php?pid=202612311916-KIND-FXUS63-AFDIND
-Issue time: 2026-12-31 19:16Z
-Matching lines: 1
-
-Surface high pressure was found over WV early this afternoon, 
-extending its influence west across Indiana. A broad area of low 
-pressure was found over the Rockies and western plains. This was 
-resulting in weak southerly flow across Central Indiana. GOES19 
-shows high cloud pushing across Central Indiana. Water vapor showed 
-strong high low pressure in place over Ontario and Hudson Bay, while 
-weak ridging was found over the Rockies.
-
-================================================================================
-
-KIND , https://mesonet.agron.iastate.edu/p.php?pid=202612312255-KIND-FXUS63-AFDIND
-Issue time: 2026-12-31 22:55Z
-Matching lines: 1
-
-GOES19 shows a broken deck of mid to high level clouds stretched 
-across Indiana. No impacts to flight category are expected in the 
-near-term with VFR conditions across all terminals.
-
-================================================================================
-
-KIND , https://mesonet.agron.iastate.edu/p.php?pid=202701010232-KIND-FXUS63-AFDIND
-Issue time: 2027-01-01 02:32Z
-Matching lines: 1
-
-Surface high pressure located near the OH/KY/PA intersection 
-continues to extend its influence throughout central Indiana 
-tonight. At the same time, GOES19 currently depicts scattered low to 
-mid level stratus in place over northeast Illinois, slowly drifting 
-towards the southeast and will continue to spread across central 
-Indiana over the next several hours. Latest RAP analysis shows the 
-stratus layer more widespread compared to previous runs. Thus, low 
-temperatures have been updated 1-3 degrees warmer to account for 
-less radiative cooling during the overnight.
-
-================================================================================
-
-KIWX , https://mesonet.agron.iastate.edu/p.php?pid=202612312341-KIWX-FXUS63-AFDIWX
-Issue time: 2026-12-31 23:41Z
-Matching lines: 1
-
-Current observations and satellite show mid and high level clouds 
-making their way east from IL and WI. Observations show southerly 
-flow of 5 to 10 knots with VFR conditions for KSBN and KFWA. 
-Conditions will remain dry with the influence of the surface high 
-pressure to our southeast. Fog is not expected to develop tonight 
-with winds remaining near and just above 5 knots along with cloud 
-cover limiting radiational cooling. Therefore, VFR conditions are 
-expected through most of the TAF period. A weak cold front is 
-expected to arrive near the end of the period at KSBN around 22Z, 
-introducing light winds out of the NW with possible cigs near
-MVFR.
-
-================================================================================
-
-KJKL , https://mesonet.agron.iastate.edu/p.php?pid=202612310630-KJKL-FXUS63-AFDJKL-AAA
-Issue time: 2026-12-31 06:30Z
+KGRR , https://mesonet.agron.iastate.edu/p.php?pid=202701020306-KGRR-FXUS63-AFDGRR
+Issue time: 2027-01-02 03:06Z
 Matching lines: 2
 
-Have blended clouds and their motion from satellite imagery into 
-a new blended model sky forecast for tonight. Low clouds over the 
-northeast portion of the JKL forecast area will erode 
-southeastward this evening, but there is uncertainty regarding 
-timing.
-
-At 18Z, temperatures ranged from the upper 30s to low 40s across
-southern and southwestern areas where skies have cleared over the
-last several hours, to the upper 20s to mid 30s where persistent low
-clouds remain along the I-64 corridor and higher eastern ridges.
-Visible satellite continues to show this cloud deck slowly
-dissipating across eastern Kentucky, with cloudy conditions generally
-persisting along and northeast of KY Highway 15.
+Northerly flow has brought copious amounts of low level moisture
+and has allowed low stratocu to overspread central and western 
+Michigan along and north of I 96. This can be seen on satellite. 
+In the latest satellite you can also see the drying as it 
+propagates southward. This corresponds with the guidance that 
+shows an improvement in low clouds between 03Z and 07Z. As winds 
+shift to the east it will bring more moist flow and allow for 
+clouds to thicken again, in and around sunrise. Those clouds 
+should linger through the first half of the morning before 
+improving early Saturday afternoon. The clearing skies along the I
+94 corridor has allowed the temps to drop. With dewpoint 
+depressions at 4C or lower, there is a chance for patchy mist/fog,
+though the persistent wind and incoming clouds should preclude it
+from becoming widespread or dense.
 
 ================================================================================
 
-KJKL , https://mesonet.agron.iastate.edu/p.php?pid=202612311825-KJKL-FXUS63-AFDJKL
-Issue time: 2026-12-31 18:25Z
+KGRR , https://mesonet.agron.iastate.edu/p.php?pid=202701020554-KGRR-FXUS63-AFDGRR
+Issue time: 2027-01-02 05:54Z
 Matching lines: 1
 
-At 18Z, temperatures ranged from the mid 30s to low 40s across
-eastern Kentucky. Satellite imagery shows thin high clouds
-streaming across southern and southeastern portions of the area,
-with mostly sunny skies elsewhere. Afternoon temperatures are
-forecast to warm into the mid 40s.
+IR loop shows abundant stratocu across northern Lower rotating
+around the upper short wave moving south across southern Lake
+Huron. HRRR guidance points toward stratocu continuing to advect
+southwestward from Lake Huron across the terminals today and then
+clearing late afternoon/early evening. Thus much of the day will
+see MVFR ceilings.
 
 ================================================================================
 
-KLOX , https://mesonet.agron.iastate.edu/p.php?pid=202612312325-KLOX-FXUS66-AFDLOX
-Issue time: 2026-12-31 23:25Z
+KGSP , https://mesonet.agron.iastate.edu/p.php?pid=202701020007-KGSP-FXUS62-AFDGSP
+Issue time: 2027-01-02 00:07Z
 Matching lines: 1
 
-However, the primary impulse later tonight and Friday is expected
-be even stronger and longer lasting, mostly focused south of Pt
-Conception. Satellite imagery clearly shows the developing storm 
-between 130w and 140w, with a large area of convective cells as 
-far south as 30n. The low latitude is impressive along with the 
-amount of convection already developing over 1000 miles away, 
-providing further confidence in a very strong storm moving into 
-southern California later tonight into Friday. Rain rates are
-expected to exceed 0.80" per hour over a wide area from Santa
-Barbara County to Los Angeles County, and as high as 2 inches per
-hour a times, particularly focused in the south facing foothills 
-and mountains. Flash flooding will be a major concern as will the 
-convective threat which does include a chance of tornados as well 
-as convective wind gusts up to 60 mph, as well as thunderstorms 
-with hail. Rain rates will remain high through Friday evening, 
-then starting to taper off in LA County after midnight.
+.AVIATION /00Z SATURDAY THROUGH WEDNESDAY/...
+At KCLT and elsewhere: VFR expected to prevail at all terminals
+through the period. That being said, satellite imagery shows a
+mostly mid-level cloud deck moving in from the west at sunset
+ahead of an approaching cold front, already covering much of the
+mtns. This arrival was several hours earlier than guidance. Of
+note...some MVFR-level ceiling was seen over the Cumberland Plateau,
+moving in our direction. Guidance eventually brings this MVFR into
+the French Broad Valley later tonight, so that is included in the
+KAVL fcst, but westerly downslope east of the mtns is expected
+to scatter out the lowest cloud deck and leave the mid-level
+ceiling. Have included a FEW050 at KCLT figuring that at least
+some of the low clouds will reach them late this evening. Wind
+will generally be light SW overnight, with the frontal passage in
+the mid/late morning, after which the direction becomes NW. Clouds
+should start to scatter out in the late afternoon Saturday.
 
 ================================================================================
 
-KLSX , https://mesonet.agron.iastate.edu/p.php?pid=202612310846-KLSX-FXUS63-AFDLSX
-Issue time: 2026-12-31 08:46Z
+KHUN , https://mesonet.agron.iastate.edu/p.php?pid=202701010842-KHUN-FXUS64-AFDHUN
+Issue time: 2027-01-01 08:42Z
 Matching lines: 1
 
-No significant changes from previous forecast. A wall of 1/4SM -
-1SM fog is the main concern through mid-morning, specifically
-how far west extends. Satellite imagery shows the fog advancing
-northwest and mid to high clouds moving in from the northwest.
-How much these clouds will stunt the fog's advancement is still
-uncertain. Kept a TEMPO for IFR vsbys at KCPS given yesterday's
-trends. Fog is expected to dissipate late this morning as winds
-increase from the south.
+Fairly tranquil conditions to start the new year, with satellite 
+revealing a mostly clear sky with just a few passing cirrus 
+overhead. These cirrus may temporarily create partly cloudy 
+conditions for a portion of the morning hours, but expect plenty 
+of sunshine through the day. Ample heating, combined with light 
+southerly flow should warm temperatures into the upper 50 to lower
+60s in most locations by the afternoon -- making it a mild start 
+to the year. A shortwave will approach the region late in the day,
+bringing additional cloud cover and some rain chances by the 
+evening hours. More on this in the section below.
 
 ================================================================================
 
-KLSX , https://mesonet.agron.iastate.edu/p.php?pid=202612311955-KLSX-FXUS63-AFDLSX
-Issue time: 2026-12-31 19:55Z
+KHUN , https://mesonet.agron.iastate.edu/p.php?pid=202701011620-KHUN-FXUS64-AFDHUN
+Issue time: 2027-01-01 16:20Z
+Matching lines: 1
+
+Dry NW flow aloft of 40-45 knots will exist across the forecast 
+area for the duration of the near term period, in the gradient 
+between an amplified 500-mb ridge over the Great Plains and a 
+shortwave trough digging southeastward from OT into the northern 
+Mid-Atlantic states. Meanwhile, light southerly flow in the low- 
+levels will persist across the TN Valley today, as our region will
+remain along the northwestern rim of a weakening high drifting 
+southwestward across SC/GA and to the south of a cold front 
+(attached to a decaying low over southwestern QC) that will drift 
+southward into the OH Valley. Although modest moistening of the 
+boundary layer will occur within this regime (dewpoints rising 
+into the m30s-m40s from a start in the l-m 20s), gradual 
+strengthening of WSW flow at the 850-mb layer will support an 
+expansive region of low clouds and sprinkles/light rain from the 
+northwest Gulf Coast into western parts of the TN Valley later 
+this afternoon. With current satellite/radar data suggesting that 
+this regime will begin shortly across northwest AL, blended 
+guidance highs in the m-u 50s may be a bit too warm (based on 
+current observations) and we will adjust these accordingly, along 
+with expanding low POPs eastward into the central portion of the 
+CWFA by late afternoon.
+
+================================================================================
+
+KHUN , https://mesonet.agron.iastate.edu/p.php?pid=202701012309-KHUN-FXUS64-AFDHUN
+Issue time: 2027-01-01 23:09Z
+Matching lines: 1
+
+MVFR to VFR cigs have prevailed across the area this afternoon as
+increasing moisture ahead of system well to our west brings mid
+level clouds to the area. Increasing chances for light rain will
+occur overnight into the morning hours tomorrow, and PROB30 groups
+have been used at both terminals to highlight the greatest window
+for rain. Decreasing cigs are forecast through the end of the TAF
+period, with IFR to LIFR conditions likely tomorrow afternoon.
+Amendments may be needed through the evening hours as we monitor
+satellite and radar trends.
+
+================================================================================
+
+KILX , https://mesonet.agron.iastate.edu/p.php?pid=202701011153-KILX-FXUS63-AFDILX
+Issue time: 2027-01-01 11:53Z
+Matching lines: 1
+
+Away from KPIA, broken-to-overcast VFR skies are currently being 
+observed at all terminals across central Illinois this morning. 
+Though, satellite trends indicate that KPIA should see increased VFR 
+cloud development over the next hour or two. The expectation through 
+the morning is that cloud bases will continue to lower, placing all 
+terminals in MVFR conditions by midday. MVFR conditions are then 
+expected to persist through the remainder of the TAF period, with 
+ceilings likely falling below 2,000 feet at all terminals between 03-
+07z Saturday. Outside of the decreasing ceilings, winds will 
+gradually shift from the south to the east-northeast as a weak 
+frontal boundary pushes through the area.
+
+================================================================================
+
+KIND , https://mesonet.agron.iastate.edu/p.php?pid=202701011433-KIND-FXUS63-AFDIND
+Issue time: 2027-01-01 14:33Z
+Matching lines: 3
+
+Surface low pressure was found over LK Huron late this morning with 
+a trailing weak boundary stretching across lower MI to Central IL 
+and nrn MO. High pressure was found over the SE states. This was 
+resulting in southerly surface flow across Indiana. GOES18 shows 
+stratocu in place across most of the forecast area. Aloft strong 
+ridging was found over the Central Plains stretching into western 
+Ontario while an upper low and trough were found over eastern 
+Ontario. The upper low was well defined in GOES19 imagery, showing a 
+classic comma. All of this was resulting in NW flow across Indiana 
+and mid level subsidence.
+
+Through the afternoon, models suggest continued mostly cloudiness 
+across central Indiana. Forecast soundings show saturation within 
+the lower levels with an inversion aloft. Furthermore aloft, dry air 
+and subsidence was in place, trapping the lower level moisture. 
+Upstream and around Indiana, GOES19 still shows plenty of stratocu 
+upstream over IL and MO. Thus a mostly cloudy day will be expected. 
+The ongoing warm air advection and warm start to the day will allow 
+for highs to reach the upper 40s for the first day of the new year.
+
+================================================================================
+
+KIND , https://mesonet.agron.iastate.edu/p.php?pid=202701011710-KIND-FXUS63-AFDIND
+Issue time: 2027-01-01 17:10Z
+Matching lines: 1
+
+Satellite imagery this morning shows an overcast deck of clouds 
+moving northward over central Indiana this morning. More clouds move 
+in from the south this evening into tonight on the edge of MVFR.
+
+================================================================================
+
+KIND , https://mesonet.agron.iastate.edu/p.php?pid=202701011840-KIND-FXUS63-AFDIND
+Issue time: 2027-01-01 18:40Z
+Matching lines: 2
+
+Surface low pressure was found over SE Ontario early this 
+afternoon with a trailing weak boundary stretching across lower MI 
+to NW Indiana and Central IL. High pressure was found over the SE 
+states. This was resulting in southwesterly surface flow across 
+Indiana. GOES19 shows stratocu in place across much of the forecast 
+area, but an area of clearing was found pushing north within the 
+lower levels from the southwest. Aloft strong ridging was found over 
+the Central Plains stretching into western Ontario while an upper 
+low and trough were found over eastern Ontario. The upper low was 
+well defined in GOES19 imagery, showing a classic comma. All of this 
+was resulting in NW flow aloft across Indiana and mid level 
+subsidence.
+
+================================================================================
+
+KIWX , https://mesonet.agron.iastate.edu/p.php?pid=202701012352-KIWX-FXUS63-AFDIWX
+Issue time: 2027-01-01 23:52Z
+Matching lines: 1
+
+Challenging aviation forecast this evening with very marginal
+boundary layer moisture trapped beneath strong subsidence
+inversion. This will lead to pockets of MVFR stratus through
+much of the period. Satellite shows some clearing over southern
+Michigan but with more stratus just upstream. Confidence is not
+high that this secondary area of stratus will reach Indiana but
+it is possible at KSBN. Similar low confidence tomorrow with 
+some guidance suggesting saturation below the inversion. Held 
+SCT for now but future forecasts may need to consider adding a 
+BKN stratus deck. Northerly winds steadily veer through the
+period but remain in the 5-10 kt range.
+
+================================================================================
+
+KJKL , https://mesonet.agron.iastate.edu/p.php?pid=202701010756-KJKL-FXUS63-AFDJKL
+Issue time: 2027-01-01 07:56Z
+Matching lines: 1
+
+The current upper air pattern is dominated by expansive ridging 
+over the Great Plains, with troughing centered over the Northeast 
+and East Coast. At the surface, high pressure is currently 
+centered over the Carolinas; locally, a weak pressure gradient and
+light winds have allowed a sizable ridge/valley split to develop,
+with valleys generally running 5-10 degrees cooler than their 
+ridgetop counterparts. With satellite imagery showing just a few 
+passing high clouds, skies should remain clear enough to continue 
+this cooling trend through the remainder of the overnight hours. 
+Valley locations should still cool into the low 20s and upper 
+teens, while lows on ridgetops should remain in the mid to upper 
+20s.
+
+================================================================================
+
+KKEY , https://mesonet.agron.iastate.edu/p.php?pid=202701010909-KKEY-FXUS62-AFDKEY
+Issue time: 2027-01-01 09:09Z
+Matching lines: 1
+
+The new year rings in with continued cool and dry conditions
+across the Keys. High pressure along the Appalachians is
+responsible for this as it is holding moderate to fresh north to
+northeasterly breezes across the Keys. Temperatures along the
+island chain are in the lower to mid 60s with dew points in the
+upper 50s to near 60. Latest satellite imagery indicate virtually
+no cloud cover over the island chain.
+
+================================================================================
+
+KKEY , https://mesonet.agron.iastate.edu/p.php?pid=202701011554-KKEY-FXUS62-AFDKEY
+Issue time: 2027-01-01 15:54Z
+Matching lines: 2
+
+.DISCUSSION...
+Issued at 1049 AM EST Fri Jan 1 2027
+The 12z sounding at KEY sampled a very stable air mass across the
+Florida Keys on this New Year's Day morning. This includes a 5
+degree Celsius inversion over a 15 mb isobaric layer just above 
+the surface. It should come as no surprise that GOES-19 visible 
+satellite imagery is detecting clear skies across the Florida Keys
+and most of the adjacent nearshore and offshore marine 
+zones. North to northeast breezes continue to support cool 
+advection across the Keys, with sampled temperatures along the 
+Island Chain in the mid to upper 70s at this late morning hour.
+
+================================================================================
+
+KKEY , https://mesonet.agron.iastate.edu/p.php?pid=202701012053-KKEY-FXUS62-AFDKEY
+Issue time: 2027-01-01 20:53Z
+Matching lines: 2
+
+.DISCUSSION...
+Issued at 1134 AM EST Fri Jan 1 2027
+Upper-level geopotential height analysis places the Florida Keys 
+under an inflection point between a trough across the western 
+North Atlantic and a strong ridge bridging over the Gulf. 
+Meanwhile, at the surface, high pressure centered over Georgia 
+continues to dominate the pressure gradient and associated north 
+to northeast continental flow across the Island Chain. As 
+expected, despite ample sunshine sampled by all available GOES-19 
+satellite products, temperatures across the Keys have struggled to
+rebound much so far this afternoon. This is owed to sea surface 
+temperatures north of the islands in the upper 50s to lower 60s in
+the shallow Florida Bay, and in the mid to upper 60s in the 
+vicinity of the Lower and Middle Keys. KBYX is void of any 
+meteorological echo returns across the entire CWA.
+
+================================================================================
+
+KKEY , https://mesonet.agron.iastate.edu/p.php?pid=202701020145-KKEY-FXUS62-AFDKEY
+Issue time: 2027-01-02 01:45Z
+Matching lines: 1
+
+Blue skies defined the weather for New Year's Day across the
+Florida Keys. Scans from the KBYX radar indicated very few
+meteorological echoes across the Florida Keys. Nighttime
+microphysics enhancements of GOES East satellite data show
+occasional streams of cumulus or stratocumulus over the waters and
+a near complete absence of upper altitude cloud cover. Breezes
+across the island chain were gentle to moderate north to
+northeasterlies during the day. Dew points along the Keys were
+steady in the upper 50s to near 60. Tonight's 00Z KKEY sounding 
+does not suggest an imminent change to the weather pattern. The
+radiosonde did not sample any layers of the atmosphere that 
+approached saturation. Northeasterly winds near the surface veered
+to stronger northwesterlies by 500 mb. Upon zooming out, it
+becomes clear that heights were rising across the entire Gulf
+Coast. Broad deep layer ridging is present across the southeastern
+United States. Water temperatures north of the Keys are in the 
+mid 60s, so expect the daily highs and lows to stay below normal 
+tonight and tomorrow. It will take at least a few days to see a 
+change to the current weather pattern across the Keys. Upon 
+review, no changes to the inherited forecast were deemed 
+necessary.
+
+================================================================================
+
+KLIX , https://mesonet.agron.iastate.edu/p.php?pid=202701020528-KLIX-FXUS64-AFDLIX
+Issue time: 2027-01-02 05:28Z
+Matching lines: 1
+
+Main forecast concern for the remainder of tonight will be fog
+development across much of the area. Looking at satellite imagery
+this evening, much of the cloud cover that was across the area 
+earlier today has cleared out. This, combined with winds already 
+going calm at several locations, has allowed for pretty efficient 
+radiational cooling. As of 10 PM, Gulfport and Pascagoula were 
+already running 5 and 7 degrees cooler than the NBM, respectively.
+Pascagoula has also been bouncing between a quarter and a half 
+mile visibility over the last hour or so. Both the HRRR and RRFS 
+forecast soundings show a fairly stout inversion setting up within
+the lowest few hundred feet of the atmosphere across coastal 
+Mississippi, so would expect more fog development as we go 
+throughout the night. With that being said, bumped temps down 2-3 
+degrees across Harrison and Jackson counties, which was pretty 
+close to the NBM10, and 1-2 degrees across Hancock and Pearl River
+counties as well as St. Tammany Parish.
+
+================================================================================
+
+KLKN , https://mesonet.agron.iastate.edu/p.php?pid=202701012201-KLKN-FXUS65-AFDLKN
+Issue time: 2027-01-01 22:01Z
+Matching lines: 1
+
+WEATHER PATTERN OVERVIEW: Current radar loop is depicting
+widespread precipitation occurring across northern and central
+Nevada at this time. Satellite imagery is showing a rather large
+upper level low pressure system rotating over southern California
+at this time. Out ahead of this system, a distinct plume of deep 
+moisture can be seen pushing northward across southern California
+and much of Nevada at this time. For tonight, the aforementioned
+upper trough will be moving east and across the forecast area
+through the overnight. A persistent stationary front will be the
+focus for additional precipitation tonight with winds shifting to
+the west with the trough passage. Current winter weather headlines
+will be allowed to continue as-is through the overnight based on
+latest model guidance. Overnight lows will be in the 20s.
+
+================================================================================
+
+KLSX , https://mesonet.agron.iastate.edu/p.php?pid=202701010601-KLSX-FXUS63-AFDLSX
+Issue time: 2027-01-01 06:01Z
 Matching lines: 1
 
 Upper-level GOES water vapor imagery shows a ridge building over the 
@@ -507,170 +984,111 @@ advection.
 
 ================================================================================
 
-KLWX , https://mesonet.agron.iastate.edu/p.php?pid=202612310741-KLWX-FXUS61-AFDLWX
-Issue time: 2026-12-31 07:41Z
+KMAF , https://mesonet.agron.iastate.edu/p.php?pid=202701010903-KMAF-FXUS64-AFDMAF
+Issue time: 2027-01-01 09:03Z
 Matching lines: 1
 
-Some fog is observed across the Alleghenies on satellite
-imagery. Elsewhere, it is clear and temps have responded 
-accordingly due to high pressure overhead.
+Happy New Year!!! We kick off 2027 with well above normal 
+temperatures thanks to ridging aloft and a lee troughing over the 
+Plains ahead of another storm system out west. Light return flow 
+may lead to a foggy morning for the southeastern parts of our 
+region. Current satellite imagery (nighttime microphysics) shows 
+fog developing over portions of central and southern Texas. We'll 
+continue to monitor visibility as the night progresses. Otherwise,
+the first day of 2027 is forecast to see widespread highs in the 
+70s, 15-20 degrees above normal! Midland Int'l may tie the record 
+warmest daily high of 76 degrees set back in 2006. Overnight lows 
+then settle into the 40s to low 50s.
 
 ================================================================================
 
-KLWX , https://mesonet.agron.iastate.edu/p.php?pid=202612311441-KLWX-FXUS61-AFDLWX
-Issue time: 2026-12-31 14:41Z
+KMAF , https://mesonet.agron.iastate.edu/p.php?pid=202701011842-KMAF-FXUS64-AFDMAF
+Issue time: 2027-01-01 18:42Z
 Matching lines: 1
 
-Any earlier fog across the Alleghenies has burned off. In the
-wake, recent GOES-19 visible satellite imagery shows abundant
-sunshine across the area. The atmosphere continues to dry with
-the 12Z IAD sounding showing a precipitable water value of 0.18
-inches, down from 0.45 inches at the same time yesterday.
+WV imagery this afternoon shows the upper ridge has begun shifting 
+east, courtesy of a deep trough approaching the west coast.  This 
+has transitioned flow aloft to southwest, although surface winds are 
+calm.  Increased thicknesses and maximum insolation is sending 
+afternoon temperatures soaring, and highs should top out almost 20 F 
+above climatology.
 
 ================================================================================
 
-KLWX , https://mesonet.agron.iastate.edu/p.php?pid=202612311915-KLWX-FXUS61-AFDLWX
-Issue time: 2026-12-31 19:15Z
+KMHX , https://mesonet.agron.iastate.edu/p.php?pid=202701010600-KMHX-FXUS62-AFDMHX
+Issue time: 2027-01-01 06:00Z
 Matching lines: 1
 
-Stout high pressure across the eastern U.S. has brought abundant
-sunshine to the local area. The latest GOES-19 visible satellite
-channel has revealed the vast snowpack remaining over the Blue
-Ridge back into the Shenandoah Valley and Allegheny Front.
-Surface conditions are quite dry as evident by the large
-temperature/dew point spread. As of early this afternoon, most
-locations are reporting temperatures well into the 40s with dew
-points in the upper teens to low 20s. Although mean pressure
-gradients have weakened given the nearby ridge, north to
-northwesterlies will continue to blow around 5 to 10 mph this
-afternoon. However, this should quickly diminish with the loss
-of diurnal heating. The combination of surface high pressure,
-clear skies, and light winds will support a rapid cooling into
-the evening and night. This is likely to make for a chilly New
-Year's Eve for those out and about. By midnight, forecast
-temperatures will fall into the mid 20s to low 30s, with mainly
-upper teens to low 20s in the mountains.
+.AVIATION /02Z FRIDAY THROUGH TUESDAY/...
+VFR mainly SKC with only some sct cirrus streaming through from
+time to time. A dry atms will preclude fog threat. Any fog 
+would be shallow with limited to no impacts at the terminals, 
+which is why there is no mention of BR or MIFG explicitly in 
+TAFs. Winds remain light out of the N-NW through the day AoB 
+6kt.
 
 ================================================================================
 
-KMAF , https://mesonet.agron.iastate.edu/p.php?pid=202612311821-KMAF-FXUS64-AFDMAF
-Issue time: 2026-12-31 18:21Z
+KMKX , https://mesonet.agron.iastate.edu/p.php?pid=202701020002-KMKX-FXUS63-AFDMKX-AAA
+Issue time: 2027-01-02 00:02Z
 Matching lines: 1
 
-WV imagery this afternoon shows a broad upper ridge over the central 
-CONUS, buttressed by a trough over the east coast and a deeper trough 
-approaching the west.  Light southwesterly surface flow and mostly 
-sunny skies are allowing temperatures to soar to unseasonably warm 
-levels, which we'll have for the duration of the forecast for most 
-locations.
+The stratus clouds cleared out of most of southern WI over the
+last few hours, but the lakeshore counties will continue to be
+under clouds through the night as northeast to east winds
+continue to bring those lake effect clouds onshore. The
+uncertainty is how far inland the clouds will get, especially by
+Saturday morning. Meanwhile, high clouds are working their way
+into the area and will obscure our view of the exact location 
+of the stratus overnight (on satellite).
 
 ================================================================================
 
-KMEG , https://mesonet.agron.iastate.edu/p.php?pid=202612311119-KMEG-FXUS64-AFDMEG
-Issue time: 2026-12-31 11:19Z
+KMPX , https://mesonet.agron.iastate.edu/p.php?pid=202701011954-KMPX-FXUS63-AFDMPX
+Issue time: 2027-01-01 19:54Z
 Matching lines: 1
 
-Nighttime satellite imagery depicts clear skies across the Mid-
-South with an area of fog developing just to our north in
-portions of southwest Kentucky. Given narrow dewpoint depression
-and calm winds, dense fog may develop near the Kentucky border by
-morning. Elsewhere, visibility reductions due to fog are
-anticipated but the densest fog should remain confined to areas
-of northwest Tennessee. For the remainder of Thursday, warming
-conditions are anticipated as southerly surface winds persist.
-Afternoon highs will land in the low and mid 50s.
+The other thing to watch for tonight is the shortwave on water vapor 
+imagery over central NoDak. There are some returns on radar over 
+southern NoDak. We haven't seen a lot of precipitation reports with 
+this reflectivity (BIS did report FZRA with the 19z ob). Add up the 
+lack of surface precipitation observations and the fact that the 
+upper wave driving this precip is heading for northern MN, we saw no 
+reason to change the dry forecast we have had through tonight, but 
+there is at least a non-zero chance for some light precipitation up 
+in northern Todd and Morrison counties.
 
 ================================================================================
 
-KMKX , https://mesonet.agron.iastate.edu/p.php?pid=202701010058-KMKX-FXUS63-AFDMKX-AAA
-Issue time: 2027-01-01 00:58Z
+KMTR , https://mesonet.agron.iastate.edu/p.php?pid=202701012335-KMTR-FXUS66-AFDMTR
+Issue time: 2027-01-01 23:35Z
 Matching lines: 1
 
-This evening's regional radar and satellite shows a complex
-synoptic setup. The mid level clouds (bases around 12000 ft and
-also a few lower clouds with bases of 3500 to 5500 ft) and 
-light returns on radar over far southwest WI and northeast IA 
-are due to mid level vorticity and frontogenesis, along with 
-high 700-500mb RH. This axis of higher RH will remain fairly 
-stationary tonight (will not make east- northeast progress) so 
-the only weather southwest WI could see from it is some 
-sprinkles.
+Deep upper level troughing swings through California today, which is 
+depicted beautifully on the water vapor satellite imagery channels. 
+This will leave us with cool, cloudy, and unsettled weather this 
+evening. As the trough passes through, a brief stint of upper level 
+ridging will set place on Saturday. Flow will support northwesterly 
+winds through Saturday morning, which may drive additional showers 
+over the coastal waters, perhaps skirting the coastline of the Bay 
+Area and Santa Cruz. However, farther south and along the Big Sur 
+Coast and Santa Lucia range, models show a more conducive 
+environment for showers through mid to late Saturday morning. For 
+now, opting to lead the Flood Watch up for Monterey and San Benito 
+counties hold until we get closer to the evening or early overnight 
+hours. In addition to the lingering showers, northwest winds will 
+pick up late tonight and continue into early Saturday afternoon. The 
+strongest winds will be observed along the coast and higher 
+elevation terrain. The highest confidence for gusts to 45 mph is 
+along the Big Sur coastline, which led to the issuance of a Wind 
+Advisory from midnight (12AM) to 1PM Saturday. Given the saturated 
+soils and the breezier winds, we could see  Once these showers die 
+down, there will be a brief lull before the next round of rain.
 
 ================================================================================
 
-KMQT , https://mesonet.agron.iastate.edu/p.php?pid=202612310757-KMQT-FXUS63-AFDMQT
-Issue time: 2026-12-31 07:57Z
-Matching lines: 3
-
-A familiar pattern continues, as GOES-East Nighttime Microphysics 
-imagery shows low clouds over much of the Upper Midwest, though 
-METARs and webcams show that foggy conditions at the surface are not 
-nearly as widespread as appears on satellite. RAP analysis shows a 
-pair of 1026mb highs centered south of the Great Lakes and over 
-Hudson Bay respectively with the nearest surface lows being a 
-991mb low over Anticosti Island (mouth of the St. Lawrence) and 
-weak lows developing in southern Alberta and western Colorado. 
-Aloft at 500mb, a pair of closed lows are rotating around the 
-province of Quebec as ridging extends from the Plains to 
-Manitoba and deep troughing is impacting the West Coast.
-
-Satellite shows low cloud cover over the western UP, expanding 
-eastward. At IWD and CMX, MVFR/IFR ceilings are settling in, 
-and while there has been some improvement in visibility at CMX 
-with clouds filling in, occasional drops to LIFR are also 
-possible over the next couple of hours. Meanwhile, fog and low 
-stratus could develop at SAW, bringing in MVFR visibility and
-IFR/LIFR ceilings the rest of the night. An improvement to MVFR
-is expected at all terminals this afternoon. All sites see 
-winds less than 5kt from the south or southwest for the period.
-
-================================================================================
-
-KMQT , https://mesonet.agron.iastate.edu/p.php?pid=202612311942-KMQT-FXUS63-AFDMQT
-Issue time: 2026-12-31 19:42Z
-Matching lines: 1
-
-GOES-East Day Cloud Phase Distinction imagery shows widespread low 
-level cloud cover across the forecast area, which is helping to 
-keep temperatures in the upper 20s to low 30s this afternoon. 
-Current radar and webcam imagery show some light lake effect 
-snowfall in the far eastern U.P. The ongoing snowfall will 
-gradually dissipate this evening as winds shift from southerly 
-(resulting in LES from Lake Michigan) to westerly (promoting LES
-from Lake Superior).
-
-================================================================================
-
-KMTR , https://mesonet.agron.iastate.edu/p.php?pid=202612310700-KMTR-FXUS66-AFDMTR
-Issue time: 2026-12-31 07:00Z
-Matching lines: 1
-
-Water vapor imagery shows a broad trough of low pressure off the
-West Coast, with the parent low wrapping up into British Columbia.
-The main cold front associated with this low moved through
-overnight, and brought widespread heavy rain, flooding, and strong
-winds to the region. Please see our PNSs for precipitation totals
-and peak wind gusts. At this point in time, radar imagery is showing
-a secondary line extending across South Bay and back into the 
-Monterey Bay area at this time and a tertiary line of showers 
-moving into North Bay. For the most part today, the rain today has
-been light to moderate, with more nuisance type flooding. 
-However, it has continued to acerbate existing flooding at gauges
-that still above flood stage. The TPW imagery shows that the 
-moisture plume feeding these storms ranging between 0.7 inches 
-across North Bay to 0.85 inches over Monterey County. There is 
-some marginal instability over the region as well, so still cannot
-rule out a thunderstorm or two. However, more concerned with the 
-925 mb low level jet focused on the Santa Lucias, with upper slope
-showers continuing in this area. There is good upper level 
-support as well, with the 500 mb jet upwards of 110 kts. That 
-said, these jets start to shift south this evening, so will likely
-let the Wind Advisory expire at 4 pm.
-
-================================================================================
-
-KOAX , https://mesonet.agron.iastate.edu/p.php?pid=202701010509-KOAX-FXUS63-AFDOAX
-Issue time: 2027-01-01 05:09Z
+KOAX , https://mesonet.agron.iastate.edu/p.php?pid=202701011137-KOAX-FXUS63-AFDOAX
+Issue time: 2027-01-01 11:37Z
 Matching lines: 1
 
 Continental satellite loops indicate low-amplitude ridging over
@@ -684,58 +1102,157 @@ thermometers closest to the Missouri state line.
 
 ================================================================================
 
-KPAH , https://mesonet.agron.iastate.edu/p.php?pid=202612310646-KPAH-FXUS63-AFDPAH
-Issue time: 2026-12-31 06:46Z
-Matching lines: 2
-
-Through early this morning the primary concern remains the
-rather remarkable long duration dense freezing fog event that
-continues over roughly the eastern half of the PAH forecast area
-this morning. Web/traffic cameras, airfield observations and
-satellite imagery show about as thick a fog bank as I recall
-seeing over the last few years centered roughly over the
-Evansville area and spreading outward about 60-80 miles. It will
-take some horizontal mixing to remove this feature as fog top
-heating from late December sun today proved mostly insufficient.
-Surface pressure gradient does start tightening this morning
-from west to east. I think the fog bank may hold on in the east
-til as least 9 to 10 am.
-
-VLIFR conditions due to dense fog are now impacting most 
-terminals as nighttime microphysics satellite imagery shows fog 
-continuing to expand across the region. Fog will remain in 
-place through daybreak Thursday morning and could cause some 
-slick spots on elevated surfaces. The one caveat is KCGI where 
-there remains uncertainty if fog development will occur. Have 
-maintained a TEMPO for IFR conditions when the probability is 
-the greatest. Calm winds tonight increase to 7-9 kts out of the 
-south by mid-morning Thursday.
-
-================================================================================
-
-KPSR , https://mesonet.agron.iastate.edu/p.php?pid=202612310618-KPSR-FXUS65-AFDPSR
-Issue time: 2026-12-31 06:18Z
+KOAX , https://mesonet.agron.iastate.edu/p.php?pid=202701011854-KOAX-FXUS63-AFDOAX
+Issue time: 2027-01-01 18:54Z
 Matching lines: 1
 
-.SHORT TERM /TODAY THROUGH THURSDAY/... 
-Latest water vapor satellite imagery and objective analysis show a 
-very potent upper-level trough situated off the northeast Pacific, 
-driving a strong atmospheric river event into much of California 
-with several waves of moderate to heavy rain and snow. Meanwhile, 
-across the Desert Southwest, ridging aloft downstream of the trough 
-will maintain quiet weather conditions in place through Thursday. 
-The ridging will also result in mild temperatures as much of the 
-lower desert communities will top out in the upper 60s to low 70s 
-along with overnight and early morning lows bottoming out in the mid 
-40s to low 50s. By Thursday through early Friday, the upper trough 
-will amplify as it dives southward before migrating eastward into 
-central/southern CA Friday with a strong surface low pressure system 
-developing along it.
+Early afternoon water vapor imagery depicts relatively low-
+amplitude mid- level ridging across the central Plains 
+downstream of a deep trough approaching the southern California 
+coast. At the surface, a weak pressure gradient and minimal 
+boundary layer mixing have supported areas of fog across 
+portions of southeast NE and southwest IA this morning. The low 
+January sun angle and additional low-level moisture advection 
+into the area has made fog slow to break up and improve this 
+morning. Otherwise, a relatively quiet day with above average 
+temperatures is expected to start the New Year. High 
+temperatures are expected to peak in the low 50s, nearly 20 
+degrees above seasonal norms, though areas with lingering low-
+level stratus may hold in the 40s.
 
 ================================================================================
 
-KPSR , https://mesonet.agron.iastate.edu/p.php?pid=202612311952-KPSR-FXUS65-AFDPSR
-Issue time: 2026-12-31 19:52Z
+KOAX , https://mesonet.agron.iastate.edu/p.php?pid=202701020553-KOAX-FXUS63-AFDOAX
+Issue time: 2027-01-02 05:53Z
+Matching lines: 1
+
+WV imagery shows the Central Plains under a ridge with a
+progressive trof just off the California coast.
+
+================================================================================
+
+KOKX , https://mesonet.agron.iastate.edu/p.php?pid=202701011918-KOKX-FXUS61-AFDOKX
+Issue time: 2027-01-01 19:18Z
+Matching lines: 1
+
+.DISCUSSION...
+.KEY MESSAGE 1... 
+A vigorous shortwave continues to dive towards the 
+area today and can currently be seen on water vapor satellite 
+imagery over the Great Lakes. An associated surface low will pass 
+just to our southwest tonight into Saturday morning and then deepen 
+rapidly off the coast as the shortwave become negatively tilted. The 
+low will deepen far offshore, with no significant impacts 
+expected for our area.
+
+================================================================================
+
+KOKX , https://mesonet.agron.iastate.edu/p.php?pid=202701012052-KOKX-FXUS61-AFDOKX
+Issue time: 2027-01-01 20:52Z
+Matching lines: 1
+
+.DISCUSSION...
+.KEY MESSAGE 1... 
+A vigorous shortwave continues to dive toward the area today 
+and can currently be seen on water vapor satellite imagery over 
+the Great Lakes. An associated surface low will pass just to our
+southwest tonight into Saturday morning and then deepen rapidly
+off the coast as the shortwave become negatively tilted. The 
+low will deepen far offshore, with no significant impacts 
+expected for our area.
+
+================================================================================
+
+KOUN , https://mesonet.agron.iastate.edu/p.php?pid=202701011733-KOUN-FXUS64-AFDOUN
+Issue time: 2027-01-01 17:33Z
+Matching lines: 1
+
+Fog remains in parts of northern Oklahoma as of the 18Z TAF cycle.
+The clear satellite trend is for this fog bank to weaken, but a
+few more hours of less-than-one-mile visibility and greatly
+reduced ceilings will occur. There should be a several-hour window
+of VFR conditions late this afternoon and just after sunset, but
+it will not take long for fog to redevelop in north central
+Oklahoma and spread south and westward across much of the area
+over the rest of the night. Much of this fog bank will be dense
+with visibilities below 1/4 mile. Tomorrow morning, winds shift to
+southeasterly and stratus will start to overtake much of the area
+south of I-40.
+
+================================================================================
+
+KPIH , https://mesonet.agron.iastate.edu/p.php?pid=202701012023-KPIH-FXUS65-AFDPIH
+Issue time: 2027-01-01 20:23Z
+Matching lines: 1
+
+Satellite and radar imagery early today show a relative break 
+in the active pattern across eastern Idaho. However, the next 
+band of precipitation is already beginning to rotate northward 
+within a deformation zone ahead of a shortwave trough pushing 
+into western Nevada, and radar/surface observations indicate 
+localized light precipitation has already begun in some areas. 
+Model guidance remains consistent in driving this band northward
+into Idaho late this afternoon, with precipitation becoming 
+orographically enhanced tonight through Saturday across south 
+and southwest facing ranges of the Central Mountains and along 
+the Continental Divide.
+
+================================================================================
+
+KPQR , https://mesonet.agron.iastate.edu/p.php?pid=202701012318-KPQR-FXUS66-AFDPQR
+Issue time: 2027-01-01 23:18Z
+Matching lines: 1
+
+.DISCUSSION...Now through Thursday...Satellite imagery and 
+surface observations as of early Friday afternoon depict mostly
+cloudy and dry conditions across northwest Oregon and southwest
+Washington as upper level troughing from the previous couple 
+days has moved southward into California. There are some 
+lingering showers just offshore of the north Oregon and south 
+Washington coast due to a weak front, however, conditions should
+completely dry out by this evening as that front dies off. 
+Tonight through Saturday afternoon, a shortwave ridge will move 
+overhead and support clearing skies and a continuation of dry 
+conditions. These clear skies will support efficient radiational
+cooling tonight, resulting in Saturday morning lows dropping to
+the upper 20s to low 30s across interior valleys. This will lead
+to widespread frost development, especially over grasses and
+elevated metal surfaces such as vehicles. Can't rule out some 
+freezing fog as well, especially in the central/southern 
+Willamette Valley. Expect a brief period of partly sunny skies 
+tomorrow morning and early afternoon with temperatures 
+rebounding into the 40s. By tomorrow evening, widespread 
+clouds return as the next system approaches the region.
+
+================================================================================
+
+KPQR , https://mesonet.agron.iastate.edu/p.php?pid=202701020544-KPQR-FXUS66-AFDPQR-AAA
+Issue time: 2027-01-02 05:44Z
+Matching lines: 1
+
+.AVIATION...Through 06z Sunday...A weak upper level trough moving 
+over the region this evening will push east of the Cascades by Sat
+morning as high pressure briefly builds. Satellite imagery shows
+high clouds persisting over the coast while clearing skies has
+allowed for low stratus to develop within the southern Willamette
+Valley. Clearing skies may also allow for localized IFR conditions
+to develop in sheltered valleys, including KHIO, but confidence
+remains low. Forecast uncertainty also includes the development
+of fog/mist versus frost tonight. Hourly probabilities for IFR VIS
+peak at 30-45% at Willamette Valley and Portland-area terminals, 
+except at KTTD where even light east winds will erode most low 
+cloud. As south to southeast winds increase ahead of an 
+approaching frontal system, low clouds should erode by 17-20z Sat 
+as clouds otherwise increase from the west. A period of MVFR cigs 
+is possible around 15z Sun as diurnal mixing begins but before low
+clouds erode. Rain begins to push onto the coast after 00z, 
+spreading inland between 02-04z Sunday. Expect lowering CIGs but 
+MVFR conditions likely hold off until after 06z Sun.
+
+================================================================================
+
+KPSR , https://mesonet.agron.iastate.edu/p.php?pid=202701010613-KPSR-FXUS65-AFDPSR
+Issue time: 2027-01-01 06:13Z
 Matching lines: 1
 
 .SHORT TERM /TODAY THROUGH SATURDAY/... 
@@ -749,171 +1266,275 @@ slight negative tilt.
 
 ================================================================================
 
-KRLX , https://mesonet.agron.iastate.edu/p.php?pid=202612310612-KRLX-FXUS61-AFDRLX
-Issue time: 2026-12-31 06:12Z
+KPSR , https://mesonet.agron.iastate.edu/p.php?pid=202701011008-KPSR-FXUS65-AFDPSR
+Issue time: 2027-01-01 10:08Z
 Matching lines: 1
 
-Visible satellite imagery this afternoon shows persnickety low
-level clouds remaining entrench over the bulk of the forecast
-area. This has kept temperatures a few degrees cooler than
-central guidance, alongside persistent freezing fog along the
-higher terrain. A slow north to south progression of clearing
-skies has taken shape across the north-central lowlands at the
-time of writing, but the sluggish nature of this improvement may
-keep many locations such as the Charleston metro area down in
-the weeds of overcast skies through sunset.
+.SHORT TERM /TODAY THROUGH SATURDAY/... 
+An impressive Pacific weather system is not too far away as
+current water vapor imagery shows clear signs of deepening just
+off the coast of southern California. There are several forecast 
+concerns for later today into early tonight, but likely most
+importantly are the strong southerly winds developing by this 
+evening as well as a line of thunderstorms potentially bringing 
+localized severe wind gusts.
 
 ================================================================================
 
-KSEW , https://mesonet.agron.iastate.edu/p.php?pid=202612311102-KSEW-FXUS66-AFDSEW
-Issue time: 2026-12-31 11:02Z
+KPSR , https://mesonet.agron.iastate.edu/p.php?pid=202701011956-KPSR-FXUS65-AFDPSR
+Issue time: 2027-01-01 19:56Z
 Matching lines: 1
 
-.SHORT TERM /TODAY THROUGH SATURDAY/...
-Satellite imagery shows large cold upper level trough offshore
-with the back edge of the trough all the way out near 150W. Jet
-stream right now aimed at Central California. Doppler radar has
-plenty of shower activity over Western Oregon with the showers
-over Western Washington mostly west of Puget Sound. Temperatures
-at 3 AM/11Z were in the upper 30s to mid 40s.
+.SHORT TERM /TODAY THROUGH SATURDAY/... 
+Latest water vapor satellite imagery shows a very powerful upper-
+level low pressure system just off the central/southern CA coast 
+with an impressive, steady plume of deep moisture being directed 
+onshore. This is resulting in bands of moderate to heavy rainfall 
+across much of the southern CA coast. Meanwhile, across our 
+region, conditions remain rather quiet for now with mostly clear 
+skies being observed. The combination of abundant sunshine and 
+southerly flow out ahead of the low pressure system will cause 
+temperatures this afternoon to spike several degrees above normal,  
+with readings topping out in the mid 70s across much of the lower 
+desert communities.
 
 ================================================================================
 
-KSHV , https://mesonet.agron.iastate.edu/p.php?pid=202612311957-KSHV-FXUS64-AFDSHV
-Issue time: 2026-12-31 19:57Z
-Matching lines: 1
+KPUB , https://mesonet.agron.iastate.edu/p.php?pid=202701012102-KPUB-FXUS65-AFDPUB
+Issue time: 2027-01-01 21:02Z
+Matching lines: 3
 
-A shift in the upper-level pattern has kicked off a warming trend
-that will extend into the first half of this weekend. Looking at 
-water vapor imagery, the weak shortwave trough that moved through 
-our region yesterday is already exiting the eastern seaboard this 
-afternoon. Meanwhile, broad upper ridging continues to build east 
-from the Rockies into the Plains with further eastward expansion 
-coming on Friday and Saturday. This will propel high temperatures 
-into the lower to mid 70s across the vast majority of our region 
-on New Year's Day and for Saturday as well. Additionally, expect 
-overnight temperatures to trend warmer as well with prevailing 
-southerly LL flow and increasing Gulf moisture over the next few 
-days. As a result, some patchy fog is expected overnight through 
-the morning hours on Friday.
+Current water vapor imagery and upper air analysis indicates increasing 
+southwest flow aloft across the Rockies ahead of a deep upper trough moving
+onshore across the West Coast at this time. GOES IR imagery has passing 
+high level moisture across the region with Blended Precipitable Water 
+Vapor imagery indicating dry air in place across southeast Colorado, though 
+has PWATs up to 200 percent of normal moving onshore across the Southern 
+California coast and into the Southern Great Basin at this time.
 
 ================================================================================
 
-KTAE , https://mesonet.agron.iastate.edu/p.php?pid=202612310642-KTAE-FXUS62-AFDTAE
-Issue time: 2026-12-31 06:42Z
+KRIW , https://mesonet.agron.iastate.edu/p.php?pid=202701011021-KRIW-FXUS65-AFDRIW
+Issue time: 2027-01-01 10:21Z
 Matching lines: 1
 
-Satellite and surface observations show a shortwave trough 
-traversing the NE Gulf coast with surface high pressure over the 
-OH/TN Valley. The former is bringing some clouds across the region
-this morning and a reinforced shot of cool/dry air. After a 
-chilly start, temperatures rebound to the upper 50s/low 60s this 
-afternoon under mostly sunny skies and light north to NE winds.
+Water vapor imagery early this morning continues to show a moisture 
+plume spanning from California through the northern Rockies. This is 
+giving western Wyoming the final pulse of snow from this event, with 
+rates heaviest before sunrise before the bulk of the moisture is 
+shunted north. Still, snow showers will linger through the rest of 
+the day across the west, with another inch or two possible in the 
+mountains by sunset. Otherwise, a fairly stacked southwest flow will 
+keep the Wyoming wind going for the usual areas along and east of 
+the Continental Divide today with gusts of 40 to 55 mph, decreasing 
+by late afternoon. Temperatures will remain warmer than normal, 
+today by about 20 degrees for many locations east of the Divide.
 
 ================================================================================
 
-KTWC , https://mesonet.agron.iastate.edu/p.php?pid=202612310825-KTWC-FXUS65-AFDTWC
-Issue time: 2026-12-31 08:25Z
+KSEW , https://mesonet.agron.iastate.edu/p.php?pid=202701011135-KSEW-FXUS66-AFDSEW
+Issue time: 2027-01-01 11:35Z
 Matching lines: 1
 
-.DISCUSSION...On this last day of 2026, satellite imagery showed
-high clouds passing thru. Thus today will be mostly sunny with
-highs 5 to 10 degrees above normal. The exception will be out 
-across western Pima county where highs will be right around 
-normal.
+.SHORT TERM /TODAY THROUGH SUNDAY/...
+Satellite imagery shows deep cold upper level trough offshore
+with the jet stream aimed at Southern California. Doppler radar
+has shower activity west of Puget Sound with just isolated 
+showers east of Puget Sound. Temperatures under mostly cloudy 
+skies at 3 AM/11Z were in the mid 30s to lower 40s.
 
 ================================================================================
 
-KVEF , https://mesonet.agron.iastate.edu/p.php?pid=202612311041-KVEF-FXUS65-AFDVEF
-Issue time: 2026-12-31 10:41Z
+KSTO , https://mesonet.agron.iastate.edu/p.php?pid=202701012117-KSTO-FXUS66-AFDSTO
+Issue time: 2027-01-01 21:17Z
 Matching lines: 1
 
-This afternoons satellite imagery depicts an impressive
-atmospheric set up across the region, with a broad and deep trough
-across much of the northeastern Pacific Ocean and a strong
-southwesterly flow taking aim at central California. This flow
-pattern has dragged a potent atmospheric river across Northern
-California and into the Sierra, with heavy snow and blizzard
-conditions ongoing in much of the Sierra range. Meanwhile,
-spillover precipitation has begun in earnest across the Owens
-Valley, with Bishop airport recording 1.25 inches of rain so far,
-exceeding the previous record for the date of 1.07 inches of 
-rainfall set in 1951. This atmospheric river will continue to sag
-southward overnight with precipitation increasing across the
-remainder of Inyo County and into the Western Mojave Desert by
-Thursday morning. Additionally, light rainfall will spread into
-parts of southern Nevada Thursday, generally along and east of 
-I-15 corridor through Thursday afternoon, and spreading further
-east after dark.
+Current satellite and radar has a broad area of light to moderate
+precipitation moving through the northern San Joaquin Valley 
+through the Sacramento Valley. HIRES guidance shows the broad area
+of rain pushing north and northeast through the Valley and into 
+the higher terrain through the remainder of the afternoon and into
+the evening hours. Areas in the Coastal Range have seen isolated 
+showers to isolated snow showers this afternoon, but are looking 
+not as wet as the other areas. Thus we ended the Winter Storm 
+Warning for the areas within the Coastal Range. The Winter Storm 
+Warning will continue for the Sierra and into the southern 
+Cascades and eastern Shasta County mountains through tomorrow 
+morning due to heavy snow and significant reductions to 
+visibility. Additional accumulations up to a foot in parts of the 
+northern Sierra (mainly along and south of I-80) while areas in 
+the southern Cascades see up to 8 inches of additional snow. Minor
+accumulations for areas in the Shasta County mountains. As for 
+rainfall, we are looking at additional 0.10-0.25 inches within 
+parts of the Valley (mainly south of I-80) and up to 0.50 inches 
+possible in parts of the foothills. We will start to see 
+precipitation move out of the area this evening and overnight, 
+with a break in activity Saturday through the afternoon hours. 
+Skies will generally clear, with filtered sunshine by late morning
+and early afternoon. Another approaching system will begin to 
+shift into the area Saturday evening and overnight bringing 
+another round of precip to the region.
 
 ================================================================================
 
-PAFG , https://mesonet.agron.iastate.edu/p.php?pid=202701010051-PAFG-FXAK69-AFDAFG
-Issue time: 2027-01-01 00:51Z
+KTOP , https://mesonet.agron.iastate.edu/p.php?pid=202701010802-KTOP-FXUS63-AFDTOP
+Issue time: 2027-01-01 08:02Z
 Matching lines: 1
 
-.SHORT TERM...Today through Sunday Night.
-Early afternoon satellite imagery shows a ridge of high 
-pressure extending north to Kodiak along with a ridge over 
-Northwest Canada, as a series of upper level lows rotate around 
-these features. The two primary lows of note will be the arctic 
-low centered over the Kotzebue Sound and another working east 
-through the Southern Bering Sea. While light snow chances will 
-lift north tonight into Friday, the first of two fronts will 
-lift northwest from Southwest Alaska Friday into Saturday with 
-widespread light to moderate snow across Western Alaska. 
-Southerly flow to the east of this front will lead to warmer and
-drier conditions, as temperatures regionwide see a noticeable 
-warming trend courtesy of 850 mb temperatures aloft 
-significantly warming.
+08Z water vapor imagery showed a broad flat ridge over the central 
+plains with an upper trough off the CA coast. This favored a surface 
+trough along the lee of the central Rockies and southerly low level 
+winds through the southern and central plains with some modest low 
+level moisture advection.
 
 ================================================================================
 
-PGUM , https://mesonet.agron.iastate.edu/p.php?pid=202612310732-PGUM-FXPQ50-AFDGUM
-Issue time: 2026-12-31 07:32Z
+KTOP , https://mesonet.agron.iastate.edu/p.php?pid=202701020433-KTOP-FXUS63-AFDTOP
+Issue time: 2027-01-02 04:33Z
+Matching lines: 1
+
+Latest satellite trends show a clearing line of the stratus moving
+northward toward the TOP terminals. Have included a TEMPO group with
+SCT ceilings to account for this, and may also see some reduced
+visibilities during that timeframe. Uncertainty remains on whether 
+fog will impact sites tonight and Saturday morning. Feel that if 
+stratus holds at KMHK, or builds back in at KTOP/KFOE, fog will be 
+less likely. Southeast sfc winds increase above 10 kts Saturday 
+morning. RA chances then increase late this period with some TS also 
+possible.
+
+================================================================================
+
+KTWC , https://mesonet.agron.iastate.edu/p.php?pid=202701011033-KTWC-FXUS65-AFDTWC
+Issue time: 2027-01-01 10:33Z
+Matching lines: 1
+
+.DISCUSSION...Happy New Year. Satellite imagery this morning
+showed a clear sky across southern Arizona under weak ridging
+aloft in advance of the storm system pounding California. The 
+first day of 2027 will be on the warm side with highs mostly 
+running 7 to 13 degrees above normal. The exception will be 
+western Pima county where highs will be slightly above normal. 
+Gusty southerly winds will be increasing into the 15 to 25 mph 
+range this afternoon which may produce patchy areas of blowing 
+dust.
+
+================================================================================
+
+KTWC , https://mesonet.agron.iastate.edu/p.php?pid=202701012151-KTWC-FXUS65-AFDTWC
+Issue time: 2027-01-01 21:51Z
+Matching lines: 1
+
+.DISCUSSION...The upper pattern this afternoon is primarily 
+defined by strong amplified trough of low pressure along the 
+West Coast. Strong dynamics associated with this feature are
+resulting in heavy rainfall across southern California with 
+strong to severe storms. Strong jet streak seen on the latest
+satellite imagery on the southeast periphery of this system 
+will force the trough to move from a neutral to negatively 
+tilted orientation over the next 12 to 24 hours...just in time 
+for it to occur wile begining to eject through Arizona. Dynamics
+associated with this movement will enhance the southerly flow 
+along and ahead of the lower level cold front associated with 
+this feature. This flow has tapped into the anomalously deep 
+moisture plume seen on the GOES precipitable water imagery this 
+afternoon, and will import it into the cold front as it swings 
+through Southeast Arizona tonight. This is evidenced by the deep
+values of IVT around 750 kg/m/s moving into our neck of the 
+woods tonight, but the shorter time frame (18 hours) will limit 
+this to an AR1 atmospheric river classification for Southeast 
+Arizona. In any event, strong flow along the front will result 
+in strong moisture convergence, which increases my confidence 
+that the band of showers along the front will enhance the 
+precipitation rates for a 1-2 hour time frame. We are still 
+expected valley rainfall amounts between 0.50 and 1.25 inches 
+with this system, but I think we may see some localized flooding
+concerns overnight tonight given the rainfall rates.
+
+================================================================================
+
+KUNR , https://mesonet.agron.iastate.edu/p.php?pid=202701020553-KUNR-FXUS63-AFDUNR
+Issue time: 2027-01-02 05:53Z
+Matching lines: 1
+
+Nighttime microphysics is showing fog over eastern SD slowly 
+creeping westward. Moist upslope flow will continue to support fog 
+development over portions of the western SD plains through early 
+Saturday morning. With high cloud cover pushing into far western SD 
+and winds becoming breezy, fog should be mostly confined to areas 
+along and north of I-90 and will struggle to make it to the Rapid 
+City area and foothills.
+
+================================================================================
+
+PGUM , https://mesonet.agron.iastate.edu/p.php?pid=202701010829-PGUM-FXPQ50-AFDGUM
+Issue time: 2027-01-01 08:29Z
 Matching lines: 1
 
 .Marianas Synopsis...
-Radar and visible satellite show partly cloudy skies and isolated
-showers across the Marianas this evening. Models and altimetry
-observations show combined seas of 5 to 7 feet.
+Visible satellite and radar imagery reveal mostly clear skies with
+isolated showers within the northwestern coastal waters of Guam.
+Altimetry east of the region suggests combined seas of 5 to 6 feet.
 
 ================================================================================
 
-PHFO , https://mesonet.agron.iastate.edu/p.php?pid=202612310637-PHFO-FXHW60-AFDHFO
-Issue time: 2026-12-31 06:37Z
+TJSJ , https://mesonet.agron.iastate.edu/p.php?pid=202701011819-TJSJ-FXCA62-AFDSJU
+Issue time: 2027-01-01 18:19Z
 Matching lines: 1
 
-No major changes have been made to the forecast with this
-evening's updates. Latest satellite imagery shows a large area of
-stable clouds moving into the islands from the east on breezy to
-locally windy trades. With dry air over the area, shower activity
-has been kept to a minimum. However, a weak low level trough will
-drift in from the north during the early morning hours, enhancing
-showers and mainly along north facing and windward slopes.
+Nearshore buoys currently indicate relatively tranquil seas between 
+2.7 and 3.6 feet across the local waters, while offshore buoy 41043 
+is reporting around 6 feet. However, radar and satellite imagery 
+already show an approaching cold front bringing showers and isolated 
+thunderstorms with lightning across the Mona Passage and offshore 
+Atlantic waters northwest of Puerto Rico. Through tonight and 
+Saturday, mariners should expect locally hazardous conditions near 
+heavy showers and thunderstorms, including gusty winds, locally 
+rough seas, and reduced visibility. As the frontal boundary moves 
+across the region tonight into Saturday, winds will shift north and 
+northeast and increase to 20 knots. At the same time, a northerly 
+swell builds into the Atlantic waters. Both ECMWF and GFS wave 
+guidance indicate seas building up to 7 feet across the offshore 
+Atlantic waters. Consequently, a Small Craft Advisory will be issued 
+for the offshore Atlantic waters from midnight tonight through 
+Saturday afternoon.
 
 ================================================================================
 
-NSTU , https://mesonet.agron.iastate.edu/p.php?pid=202701010101-NSTU-FXZS60-AFDPPG
-Issue time: 2027-01-01 01:01Z
-Matching lines: 1
+NSTU , https://mesonet.agron.iastate.edu/p.php?pid=202701020105-NSTU-FXZS60-AFDPPG
+Issue time: 2027-01-02 01:05Z
+Matching lines: 2
 
-.DISCUSSION...
-Warmer than normal temperatures have kept hot and humid conditions
-across the territory for the last couple of days. These observations
-are supported by the latest upper air data (RAOB) from this 
-afternoon (01/00Z) compared to the last few RAOBs. A very high 
-relative humidity at the lower levels with an inversion around 850
-mb to the 650 mb levels. Also evident on the latest RAOB is the
-increased potential for thunderstorms. On the latest satellite
-imageries, clouds from the trough to the west-north-east will
-continue to move closer and over the area through at least Friday
-afternnon. Model data suggests a couple of low pressure systems
-embedded within the trough axis will likely drive local weather
-patterns for the next couple of days. However, model data show
-these low pressure systems remaining weakened, and not developing
-any further with time. Model data also suggests that the trough to
-the north will likely move over the islands by tonight, increasing
-the potential for showers and possible thunderstorms. The high
-pressure system to the south will continue to hold the
-aforementioned trough and systems just slightly north of the area.
+.Short Term [Tonight through Sunday]...
+Upper air observatins (RAOB) from this afternoon (02/00Z) reflects  
+a telling story of instability in the atmosphere, with increasing
+values of moisture (PWAT), disturbances (KINX), stored energy 
+(CAPE), and thunderstorm signal (TOTL) over the area. These 
+conditions are also reflected on the latest satellite imageries 
+showing the active trough to the north and east moving closer and 
+over the territory. Also observed throughout the day were moderate 
+showers moving across the islands with gusty winds from time to 
+time, and very warm temperatures with heat indices peaking at the
+lower 100s. Model data suggests the trough will continue to move 
+over the area as it increases the potential for showers and gusty 
+winds for tonight through the end of the short term forecast 
+period. Thus, expect cloudy skies with numerous showers and 
+moderate easterlies with higher gusts to remain for this time 
+frame.
+
+.Marine...
+Combined seas of 6 to 8 feet has elevated to around 7 to 9 feet
+within the last couple of hours as shown on the PacIOOS Aunu'u
+buoy data. These values align with the moderate easterlies with
+higher gusts observed manually and on the latest satellite ASCAT
+swaths of wind data earlier in the day. Model data suggest seas 
+to remain at 7 to 9 feet for tonight before subsiding to 6 to 8 
+feet on Saturday. However, model data show winds maintaining a
+moderate east flow through at least Tuesday. Additionally, with
+the active trough to the north and east slowly moving over the 
+area, gusty winds and thunderstorms embedded will likely elevate
+seas and winds nearby. Whether seas will further subside by
+Saturday as shown by model projections will be determined as more
+data becomes available. In the meantime, the threat of elevated
+seas, high surfs, and strong rip currents remains across the
+coastal waters of American Samoa.
